@@ -1,7 +1,150 @@
 {
-  "generated_at": "2026-11-29T11:30:14.129335+00:00",
+  "generated_at": "2026-11-29T19:56:42.185320+00:00",
   "count": 5000,
   "questions": [
+    {
+      "source": "stocktwits",
+      "symbol": "SPY",
+      "id": "670351969",
+      "title": "$SPY $QQQ  \n \nWatch 725 on $SPY Does price confirm or not the breakout of resistance?  If no confirmation, it&#39;s a fakeout. If confirmed with price closing higher than Friday close then watch 740 resistance.",
+      "url": "https://stocktwits.com/symbol/SPY",
+      "score": 0,
+      "num_comments": 0,
+      "created_utc": "2026-11-29T19:51:03Z",
+      "first_seen_utc": 1795982202
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "TSLA",
+      "id": "670351943",
+      "title": "$TSLA   \nKalshi? LOL!",
+      "url": "https://stocktwits.com/symbol/TSLA",
+      "score": 1,
+      "num_comments": 0,
+      "created_utc": "2026-11-29T19:50:00Z",
+      "first_seen_utc": 1795982202
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "BTC.X",
+      "id": "670351928",
+      "title": "$SPY $DIA $VOO $BTC.X   \n \nhttps://www.youtube.com/watch?v=qLGEZ-0PCJM",
+      "url": "https://stocktwits.com/symbol/BTC.X",
+      "score": 1,
+      "num_comments": 0,
+      "created_utc": "2026-11-29T19:49:01Z",
+      "first_seen_utc": 1795982202
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "SPY",
+      "id": "670351914",
+      "title": "$SPY Banks are collapsing, again???",
+      "url": "https://stocktwits.com/symbol/SPY",
+      "score": 0,
+      "num_comments": 0,
+      "created_utc": "2026-11-29T19:48:15Z",
+      "first_seen_utc": 1795982202
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "SPY",
+      "id": "670351751",
+      "title": "$SPY $QQQ \nMachine based trading is now over 70% of market movement. Can\u2019t beat em ? Join em. \ud83d\udcb8\u26a1\ufe0f",
+      "url": "https://stocktwits.com/symbol/SPY",
+      "score": 1,
+      "num_comments": 0,
+      "created_utc": "2026-11-29T19:40:51Z",
+      "first_seen_utc": 1795982202
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "SPY",
+      "id": "670351691",
+      "title": "$SPY https://youtu.be/4YkVB08Jq7c?is=aRFbFnhyCvBC-ke-",
+      "url": "https://stocktwits.com/symbol/SPY",
+      "score": 0,
+      "num_comments": 0,
+      "created_utc": "2026-11-29T19:38:40Z",
+      "first_seen_utc": 1795982202
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "BTC.X",
+      "id": "670351685",
+      "title": "$BTC.X  oh you want a quarter do ya? \n\nPretty self destructive. No way to fix that. You can only play long and short in smaller time frames. But there\u2019s no repairing the price now.  It has a shot next year. Only a shot if it misses its shot it\u2019s a real mess.   Wise guy",
+      "url": "https://stocktwits.com/symbol/BTC.X",
+      "score": 0,
+      "num_comments": 0,
+      "created_utc": "2026-11-29T19:38:23Z",
+      "first_seen_utc": 1795982202
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "TSLA",
+      "id": "670351663",
+      "title": "$SPY $QQQ $TSLA $DJT &gt;&gt;&gt;\n\n10sof thousands of $SPCX Starlink unauthorized accounts are operating inside Iran \ud83c\uddee\ud83c\uddf7 \n\nThis is an undeniable fact! \ud83d\udcaf \n\nMusk is unable to control access to his technology \n\nWhat does that mean for AI systems? \n\nhttps://youtu.be/SKxFmFHneMY?is=_0vuyX_FS5dOZHyY",
+      "url": "https://stocktwits.com/symbol/TSLA",
+      "score": 3,
+      "num_comments": 0,
+      "created_utc": "2026-11-29T19:37:08Z",
+      "first_seen_utc": 1795982202
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "AAPL",
+      "id": "670350993",
+      "title": "Imagine $AAPL, $MSFT and $NVDA represent 90% of your investment portfolio. \n \nYou own three different companies, but are you adequately diversified? \n \nHow do you evaluate sector concentration and correlation risk when building your portfolio?",
+      "url": "https://stocktwits.com/symbol/AAPL",
+      "score": 0,
+      "num_comments": 0,
+      "created_utc": "2026-11-29T19:06:28Z",
+      "first_seen_utc": 1795982202
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "TSLA",
+      "id": "670350285",
+      "title": "$SPY $SOXL $NVDA $TSLA $AMD \n\nPrediction for this week?",
+      "url": "https://stocktwits.com/symbol/TSLA",
+      "score": 0,
+      "num_comments": 0,
+      "created_utc": "2026-11-29T18:35:24Z",
+      "first_seen_utc": 1795982202
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "TSLA",
+      "id": "670348979",
+      "title": "$TSLA $TSLAX.X  \nhttps://x.com/elonmusk/status/2126959524456079404?a=yIkl92INdwzrHfl7XjI&amp;s=20 \n3:40 AM Nov 29, 2026",
+      "url": "https://stocktwits.com/symbol/TSLA",
+      "score": 4,
+      "num_comments": 0,
+      "created_utc": "2026-11-29T17:36:52Z",
+      "first_seen_utc": 1795982202
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "AAPL",
+      "id": "670347479",
+      "title": "Fresh on my newsletter  \n \nGoogle Time? And Nvidia...Is It A Whiff Or A Stench of Corruption \n \nhttps://www.howardlindzon.com/p/google-time-and-nvidia-is-it-a-whiff-or-a-stench-of-corruption \n \n \n$SPY $QQQ $NVDA $AAPL $GOOG",
+      "url": "https://stocktwits.com/symbol/AAPL",
+      "score": 4,
+      "num_comments": 0,
+      "created_utc": "2026-11-29T16:32:12Z",
+      "first_seen_utc": 1795982202
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "AAPL",
+      "id": "670347223",
+      "title": "$AAPL     &quot;Apple Stock Isn\u2019t Just an Anti-AI Haven. It\u2019s an All-Purpose Winner.&quot;--this is the title of an article in Barron&#39;s Nov 27 edition----I don&#39;t subscribe to Barrons--can someone who does copy and paste the article here or at least the part mentioning Apple as the toll collector for AI ????",
+      "url": "https://stocktwits.com/symbol/AAPL",
+      "score": 0,
+      "num_comments": 0,
+      "created_utc": "2026-11-29T16:21:11Z",
+      "first_seen_utc": 1795982202
+    },
     {
       "source": "stocktwits",
       "symbol": "BTC.X",
@@ -173,7 +316,7 @@
       "id": "670340650",
       "title": "Clues for Stock market directions-      \n                                                                                                                                                           \n MAG 7 &amp; SPY&amp;  QQQ &amp;  Tech Stocks Trend &amp; Technical:                                                                                                                    \nhttps://youtu.be/AUHeIV-EagY?si=Xhjrja3Ahc_WJx_D \n                                                                \n- Stock Market new ATH or crashing??                                                                                          \n- Support &amp; Resistance Guide \n  \n$AAPL $AMZN $MSFT $GOOGL $META",
       "url": "https://stocktwits.com/symbol/AAPL",
-      "score": 1,
+      "score": 2,
       "num_comments": 0,
       "created_utc": "2026-11-29T06:02:56Z",
       "first_seen_utc": 1795951814
@@ -360,7 +503,7 @@
       "id": "670336216",
       "title": "$AAPL \u2014 Weekly continuation breakout with impressive relative strength. \n \nThe caveat? Valuation remains expensive \n \nCan momentum continue to trump fundamentals? \n \nI&#39;ll break down the technical setup, key levels and risks in tomorrow&#39;s Best Stock Charts video \nhttps://share.trendspider.com/chart/AAPL/684212jzai",
       "url": "https://stocktwits.com/symbol/AAPL",
-      "score": 1,
+      "score": 2,
       "num_comments": 0,
       "created_utc": "2026-11-28T23:57:33Z",
       "first_seen_utc": 1795917186
@@ -54858,149 +55001,6 @@
       "num_comments": 0,
       "created_utc": 1791995094,
       "first_seen_utc": 1792005169
-    },
-    {
-      "source": "reddit",
-      "subreddit": "personalfinance",
-      "id": "1x5vcir",
-      "title": "Where should I be saving? Retirement or normal brokerage account?",
-      "url": "https://www.reddit.com/r/personalfinance/comments/1x5vcir/where_should_i_be_saving_retirement_or_normal/",
-      "score": 0,
-      "num_comments": 0,
-      "created_utc": 1791994191,
-      "first_seen_utc": 1792005169
-    },
-    {
-      "source": "reddit",
-      "subreddit": "personalfinance",
-      "id": "1x5uw3q",
-      "title": "How are my current investments?",
-      "url": "https://www.reddit.com/r/personalfinance/comments/1x5uw3q/how_are_my_current_investments/",
-      "score": 0,
-      "num_comments": 0,
-      "created_utc": 1791993195,
-      "first_seen_utc": 1792005169
-    },
-    {
-      "source": "reddit",
-      "subreddit": "personalfinance",
-      "id": "1x5u1ql",
-      "title": "25, \u00a330k in savings/investments, about to move out: am I holding too much cash?",
-      "url": "https://www.reddit.com/r/personalfinance/comments/1x5u1ql/25_30k_in_savingsinvestments_about_to_move_out_am/",
-      "score": 0,
-      "num_comments": 0,
-      "created_utc": 1791991247,
-      "first_seen_utc": 1792005169
-    },
-    {
-      "source": "reddit",
-      "subreddit": "personalfinance",
-      "id": "1x5tvbr",
-      "title": "Why is 401k loan to repay debt so bad?",
-      "url": "https://www.reddit.com/r/personalfinance/comments/1x5tvbr/why_is_401k_loan_to_repay_debt_so_bad/",
-      "score": 0,
-      "num_comments": 0,
-      "created_utc": 1791990840,
-      "first_seen_utc": 1792005169
-    },
-    {
-      "source": "reddit",
-      "subreddit": "personalfinance",
-      "id": "1x5tuxb",
-      "title": "Best place to consolidate accounts?",
-      "url": "https://www.reddit.com/r/personalfinance/comments/1x5tuxb/best_place_to_consolidate_accounts/",
-      "score": 0,
-      "num_comments": 0,
-      "created_utc": 1791990815,
-      "first_seen_utc": 1792005169
-    },
-    {
-      "source": "reddit",
-      "subreddit": "stocks",
-      "id": "1x5tkji",
-      "title": "Which individual stocks do you think will be the first to experience a V-shaped recovery in the current market?",
-      "url": "https://www.reddit.com/r/stocks/comments/1x5tkji/which_individual_stocks_do_you_think_will_be_the/",
-      "score": 0,
-      "num_comments": 0,
-      "created_utc": 1791990159,
-      "first_seen_utc": 1792005169
-    },
-    {
-      "source": "reddit",
-      "subreddit": "stocks",
-      "id": "1x5t70s",
-      "title": "Best \"Buy the Dip\" Stocks This Week?",
-      "url": "https://www.reddit.com/r/stocks/comments/1x5t70s/best_buy_the_dip_stocks_this_week/",
-      "score": 0,
-      "num_comments": 0,
-      "created_utc": 1791989303,
-      "first_seen_utc": 1792005169
-    },
-    {
-      "source": "stocktwits",
-      "symbol": "SPY",
-      "id": "666467691",
-      "title": "$SPY omg today could be the day, the streak could be broken. Will we hit -1%?",
-      "url": "https://stocktwits.com/symbol/SPY",
-      "score": 0,
-      "num_comments": 0,
-      "created_utc": "2026-10-14T14:18:05Z",
-      "first_seen_utc": 1791987706
-    },
-    {
-      "source": "stocktwits",
-      "symbol": "SPY",
-      "id": "666467689",
-      "title": "$USO I do not see any avoidance to this escalating worse and worse. I am actually a bit afraid of what will come from such a massive oil and refinery shortages. We can all laugh and be comfy now. But without oil and fuels the whole global economies GDP goes to sh!t, business in the usa are already folding like Trucking companies who can not keep up with diesel fuel costs!  \nAnd Trump will deny ALLLLLLLLL of his and his Israeli/Russia mafia&#39;s wrong doings! DENY IT ALL! Trump is a PSYCHOPATH! EVERYONE IN HIS CABINET ARE PSYCHOPATHS , IF YOU ARE WILLING TO RAPE CHILDREN AND THEN KILL THE KIDS AND EAT THEM AND CALL IT BEEF JERKY! THEN AMERICANS! (MAGAS) WHAT THE HELL DID YOU EXPECT!?? FLOWERS AND GOLDEN BRICKS FOR ROADS!? $SPY",
-      "url": "https://stocktwits.com/symbol/SPY",
-      "score": 1,
-      "num_comments": 0,
-      "created_utc": "2026-10-14T14:18:04Z",
-      "first_seen_utc": 1791987706
-    },
-    {
-      "source": "stocktwits",
-      "symbol": "BTC.X",
-      "id": "666467387",
-      "title": "$BTC.X dip before the rip?",
-      "url": "https://stocktwits.com/symbol/BTC.X",
-      "score": 3,
-      "num_comments": 0,
-      "created_utc": "2026-10-14T14:16:40Z",
-      "first_seen_utc": 1791987706
-    },
-    {
-      "source": "stocktwits",
-      "symbol": "NVDA",
-      "id": "666466874",
-      "title": "$BB $BB.TSX : Out QNX team is throwing everything at this Physical AI thingy. And why not, eh! QNX Everywhere was the start mostly for academics. Now it&#39;s the Launchpad for the real world application. You have to catch them early. At the macro level we have all the big chip vendors on board. That gives academics and startups easy access through those chip companies. As we all see our share price doesn&#39;t go up or down based on our earnings. Last big jump came from when the news of $NVDA signing QNX 8.0 for their physical AI platform on April20. We since reported two big earning beats and the share price dropped. So what&#39;s the next news that will move this stock? Not Alloy Kore, not big contract, or not big earning beat? It&#39;s the spin off, if you ask me. And the spin off will happen only when it makes financial sense. How will Tim Foote figure out what the financial sense is? This management is sitting on pile of RSUs and shares. And the only financial sense here is the sp @$50.",
-      "url": "https://stocktwits.com/symbol/NVDA",
-      "score": 1,
-      "num_comments": 0,
-      "created_utc": "2026-10-14T14:14:16Z",
-      "first_seen_utc": 1791987706
-    },
-    {
-      "source": "reddit",
-      "subreddit": "personalfinance",
-      "id": "1x5sat8",
-      "title": "What do you think of Fidelity 529?",
-      "url": "https://www.reddit.com/r/personalfinance/comments/1x5sat8/what_do_you_think_of_fidelity_529/",
-      "score": 0,
-      "num_comments": 0,
-      "created_utc": 1791987131,
-      "first_seen_utc": 1791987706
-    },
-    {
-      "source": "stocktwits",
-      "symbol": "BTC.X",
-      "id": "666466101",
-      "title": "$BTC.X $SOL.X $ZEC.X \n\nHas Trump done any good from crypto? \n\nEverything is still down since he took office",
-      "url": "https://stocktwits.com/symbol/BTC.X",
-      "score": 1,
-      "num_comments": 0,
-      "created_utc": "2026-10-14T14:10:43Z",
-      "first_seen_utc": 1791987706
     }
   ]
 }
