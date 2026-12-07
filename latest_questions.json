@@ -1,7 +1,172 @@
 {
-  "generated_at": "2026-12-07T06:02:43.499834+00:00",
+  "generated_at": "2026-12-07T19:02:36.469431+00:00",
   "count": 5000,
   "questions": [
+    {
+      "source": "stocktwits",
+      "symbol": "SPY",
+      "id": "671035349",
+      "title": "$SPY where was this price action all last week when it climbed straight up?",
+      "url": "https://stocktwits.com/symbol/SPY",
+      "score": 0,
+      "num_comments": 0,
+      "created_utc": "2026-12-07T18:58:26Z",
+      "first_seen_utc": 1796670156
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "NVDA",
+      "id": "671035344",
+      "title": "$NVDA that killed US soldiers in Iran. So is it a treason?",
+      "url": "https://stocktwits.com/symbol/NVDA",
+      "score": 0,
+      "num_comments": 0,
+      "created_utc": "2026-12-07T18:58:22Z",
+      "first_seen_utc": 1796670156
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "NVDA",
+      "id": "671035331",
+      "title": "THIS IS CRAZY TO SEE.\n\n$NVDA is taking a serious hit today.\n\nAre we heading towards $100, or is this a buying opportunity?",
+      "url": "https://stocktwits.com/symbol/NVDA",
+      "score": 1,
+      "num_comments": 0,
+      "created_utc": "2026-12-07T18:58:11Z",
+      "first_seen_utc": 1796670156
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "NVDA",
+      "id": "671035322",
+      "title": "$NVDA President Trump needs to undertake the following:\n\n1. U.S. purchases a 10-15% stake in Nvidia.\n\n2. Suspend the shorting of the company&#39;s stock for 90 days.\n\n3. Stop the trading of the company&#39;s stock on all foreign exchanges.\n\nNvidia&#39;s success insures the U.S.&#39;s\ndominance. Why fuck with it?",
+      "url": "https://stocktwits.com/symbol/NVDA",
+      "score": 0,
+      "num_comments": 0,
+      "created_utc": "2026-12-07T18:58:07Z",
+      "first_seen_utc": 1796670156
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "NVDA",
+      "id": "671035271",
+      "title": "$NVDA nonsense news from 2020.. anybody else have something they want to trash talk with?  \n.",
+      "url": "https://stocktwits.com/symbol/NVDA",
+      "score": 2,
+      "num_comments": 0,
+      "created_utc": "2026-12-07T18:57:30Z",
+      "first_seen_utc": 1796670156
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "NVDA",
+      "id": "671035211",
+      "title": "$NVDA they keep repeating the same thing. How about financial fraud? 10q is missing.",
+      "url": "https://stocktwits.com/symbol/NVDA",
+      "score": 0,
+      "num_comments": 0,
+      "created_utc": "2026-12-07T18:56:54Z",
+      "first_seen_utc": 1796670156
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "NVDA",
+      "id": "671035198",
+      "title": "$NVDA what the actual fuk is so special about $130 price?",
+      "url": "https://stocktwits.com/symbol/NVDA",
+      "score": 0,
+      "num_comments": 0,
+      "created_utc": "2026-12-07T18:56:49Z",
+      "first_seen_utc": 1796670156
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "BTC.X",
+      "id": "671035196",
+      "title": "$BTC.X \nTrump got hit with a margin call on Bitcoin backed loan . LOL\n\nwho&#39;s next ?",
+      "url": "https://stocktwits.com/symbol/BTC.X",
+      "score": 0,
+      "num_comments": 0,
+      "created_utc": "2026-12-07T18:56:49Z",
+      "first_seen_utc": 1796670156
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "NVDA",
+      "id": "671035174",
+      "title": "$NVDA \n\nhttps://x.com/polymarket/status/2129999333978251609?a=BKgwNKgzBisMxQE94ZU&amp;s=48\n\nToday in Congress\u2014rightfully so\u2014this was compared to handing over atomic secrets to Hitler. This is just the beginning; he will eventually be ousted. In my view, they are buying time while, behind the scenes, they search for a replacement of high stature.\n\nIn my opinion, he should go to prison for 20 years\u2014to serve as a deterrent and send a clear message to CEOs at other companies. We are on the brink of a global war 3  with the Chinese.",
+      "url": "https://stocktwits.com/symbol/NVDA",
+      "score": 0,
+      "num_comments": 0,
+      "created_utc": "2026-12-07T18:56:39Z",
+      "first_seen_utc": 1796670156
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "SPY",
+      "id": "671035117",
+      "title": "Most $SPY options money went to puts today (Dec 7): roughly two-thirds of the $1.1B in premium went that way, on 2,528,719 contracts (bearish). As for the fund, it is at $721 (down 1%). Leading the flow: 23,712 puts expiring Dec 11 for about $29.0M, mostly new positions. Figures exclude 0DTE contracts. \n \nTechnicals: under both the 50-day ($753) and the 200-day ($735). \n \nSource: GTA Terminal from Global Traders Academy. \n \nRead the article for full details: \nhttps://globaltradersacademy.com/articles/spdr-s-p-500-etf-spy-institutional-flow-at-1-30-pm-301m-more-in-puts-since-11?utm_source=stocktwits",
+      "url": "https://stocktwits.com/symbol/SPY",
+      "score": 0,
+      "num_comments": 0,
+      "created_utc": "2026-12-07T18:56:17Z",
+      "first_seen_utc": 1796670156
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "NVDA",
+      "id": "671035100",
+      "title": "$NVDA Isn&#39;t the blue wave just awesome?",
+      "url": "https://stocktwits.com/symbol/NVDA",
+      "score": 0,
+      "num_comments": 0,
+      "created_utc": "2026-12-07T18:56:09Z",
+      "first_seen_utc": 1796670156
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "TSLA",
+      "id": "671034085",
+      "title": "$TSLA  $SPCX  \n&quot;Giant Chip Fab&quot; &quot;Hopping TardCar&quot; or &quot;Data Centers in Space&quot;  story tomorrow? \n.",
+      "url": "https://stocktwits.com/symbol/TSLA",
+      "score": 2,
+      "num_comments": 0,
+      "created_utc": "2026-12-07T18:45:56Z",
+      "first_seen_utc": 1796670156
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "AAPL",
+      "id": "671032917",
+      "title": "$AAPL 370 close today??",
+      "url": "https://stocktwits.com/symbol/AAPL",
+      "score": 1,
+      "num_comments": 0,
+      "created_utc": "2026-12-07T18:35:26Z",
+      "first_seen_utc": 1796670156
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "AAPL",
+      "id": "671025136",
+      "title": "$AAPL saw 9.9M shares trade away from the exchanges on Friday (Dec 4), 28.9% of volume at 0.7x normal (neutral). Dark pools carried 30.9% of the trading over that five-session span. With five sessions averaging 11.8M shares, Friday came out the lightest. \n \nTechnicals: holding on top of the 50-day, around $345 just under the price. \n \nSource: GTA Terminal from Global Traders Academy. \n \nRead the article for full details: \nhttps://globaltradersacademy.com/articles/apple-aapl-5-day-dark-pool-trend-off-exchange-volume-fading-dec-7?utm_source=stocktwits",
+      "url": "https://stocktwits.com/symbol/AAPL",
+      "score": 0,
+      "num_comments": 0,
+      "created_utc": "2026-12-07T17:27:48Z",
+      "first_seen_utc": 1796670156
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "AAPL",
+      "id": "671024471",
+      "title": "$SPY $MSFT  $QQQ $AAPL \nPretty impressive Mr Softie &amp; Fruit are flat/small green! \n\nWhat if those turned deep red?\nOr exploded from here. \n\nKinda feels a bit artificial.",
+      "url": "https://stocktwits.com/symbol/AAPL",
+      "score": 0,
+      "num_comments": 0,
+      "created_utc": "2026-12-07T17:21:59Z",
+      "first_seen_utc": 1796670156
+    },
     {
       "source": "stocktwits",
       "symbol": "NVDA",
@@ -54836,171 +55001,6 @@
       "num_comments": 0,
       "created_utc": 1792174495,
       "first_seen_utc": 1792175948
-    },
-    {
-      "source": "stocktwits",
-      "symbol": "NVDA",
-      "id": "666725314",
-      "title": "$CRWV $NBIS $BE $MU $NVDA where is my peace deal ?",
-      "url": "https://stocktwits.com/symbol/NVDA",
-      "score": 1,
-      "num_comments": 0,
-      "created_utc": "2026-10-16T18:14:43Z",
-      "first_seen_utc": 1792175948
-    },
-    {
-      "source": "stocktwits",
-      "symbol": "BTC.X",
-      "id": "666724766",
-      "title": "$COIN remember the good old days where this tracked $BTC.X 1:1 ? Now it&#39;s just an opex slave like every other meme stock",
-      "url": "https://stocktwits.com/symbol/BTC.X",
-      "score": 2,
-      "num_comments": 0,
-      "created_utc": "2026-10-16T18:11:00Z",
-      "first_seen_utc": 1792175948
-    },
-    {
-      "source": "reddit",
-      "subreddit": "dividends",
-      "id": "1x7nek3",
-      "title": "An I doing it right?",
-      "url": "https://www.reddit.com/r/dividends/comments/1x7nek3/an_i_doing_it_right/",
-      "score": 0,
-      "num_comments": 0,
-      "created_utc": 1792173939,
-      "first_seen_utc": 1792222364
-    },
-    {
-      "source": "reddit",
-      "subreddit": "FinancialPlanning",
-      "id": "1x7n1tf",
-      "title": "How can I transfer my mom\u2019s $7,000 SEP IRA from Primerica to Fidelity and invest for her retirement?",
-      "url": "https://www.reddit.com/r/FinancialPlanning/comments/1x7n1tf/how_can_i_transfer_my_moms_7000_sep_ira_from/",
-      "score": 0,
-      "num_comments": 0,
-      "created_utc": 1792173139,
-      "first_seen_utc": 1792192622
-    },
-    {
-      "source": "reddit",
-      "subreddit": "tax",
-      "id": "1x7msfv",
-      "title": "Virginia doesn\u2019t accept voluntary payments during active bankruptcy?",
-      "url": "https://www.reddit.com/r/tax/comments/1x7msfv/virginia_doesnt_accept_voluntary_payments_during/",
-      "score": 0,
-      "num_comments": 0,
-      "created_utc": 1792172532,
-      "first_seen_utc": 1792267537
-    },
-    {
-      "source": "reddit",
-      "subreddit": "personalfinance",
-      "id": "1x7mdbq",
-      "title": "25/US Car got Repo'd, Bills are Due, What Should I Do?",
-      "url": "https://www.reddit.com/r/personalfinance/comments/1x7mdbq/25us_car_got_repod_bills_are_due_what_should_i_do/",
-      "score": 0,
-      "num_comments": 0,
-      "created_utc": 1792171556,
-      "first_seen_utc": 1792175948
-    },
-    {
-      "source": "reddit",
-      "subreddit": "stocks",
-      "id": "1x7m9yr",
-      "title": "Just buy, log out, and check back in a month?",
-      "url": "https://www.reddit.com/r/stocks/comments/1x7m9yr/just_buy_log_out_and_check_back_in_a_month/",
-      "score": 0,
-      "num_comments": 0,
-      "created_utc": 1792171347,
-      "first_seen_utc": 1792175948
-    },
-    {
-      "source": "reddit",
-      "subreddit": "FinancialPlanning",
-      "id": "1x7lzzm",
-      "title": "What kind of trust fund and what kind of attorney?",
-      "url": "https://www.reddit.com/r/FinancialPlanning/comments/1x7lzzm/what_kind_of_trust_fund_and_what_kind_of_attorney/",
-      "score": 0,
-      "num_comments": 0,
-      "created_utc": 1792170708,
-      "first_seen_utc": 1792192622
-    },
-    {
-      "source": "reddit",
-      "subreddit": "personalfinance",
-      "id": "1x7lu8m",
-      "title": "Use existing HYSA to help fund car payment or open a CMA?",
-      "url": "https://www.reddit.com/r/personalfinance/comments/1x7lu8m/use_existing_hysa_to_help_fund_car_payment_or/",
-      "score": 0,
-      "num_comments": 0,
-      "created_utc": 1792170339,
-      "first_seen_utc": 1792175948
-    },
-    {
-      "source": "reddit",
-      "subreddit": "povertyfinance",
-      "id": "1x7ljsp",
-      "title": "Moved to Philadelphia for a job that fell through. Now I\u2019m behind on rent and struggling to eat. What resources am I missing?",
-      "url": "https://www.reddit.com/r/povertyfinance/comments/1x7ljsp/moved_to_philadelphia_for_a_job_that_fell_through/",
-      "score": 0,
-      "num_comments": 0,
-      "created_utc": 1792169689,
-      "first_seen_utc": 1792175948
-    },
-    {
-      "source": "reddit",
-      "subreddit": "povertyfinance",
-      "id": "1x7lekg",
-      "title": "How do you all feel about being around people who put all their money in their savings then complain about not having any money?",
-      "url": "https://www.reddit.com/r/povertyfinance/comments/1x7lekg/how_do_you_all_feel_about_being_around_people_who/",
-      "score": 0,
-      "num_comments": 0,
-      "created_utc": 1792169358,
-      "first_seen_utc": 1792175948
-    },
-    {
-      "source": "reddit",
-      "subreddit": "povertyfinance",
-      "id": "1x7l7w9",
-      "title": "Escrow shortage letter because home insurance jumped. What are my options when I can't absorb the new payment?",
-      "url": "https://www.reddit.com/r/povertyfinance/comments/1x7l7w9/escrow_shortage_letter_because_home_insurance/",
-      "score": 0,
-      "num_comments": 0,
-      "created_utc": 1792168945,
-      "first_seen_utc": 1792175948
-    },
-    {
-      "source": "reddit",
-      "subreddit": "stocks",
-      "id": "1x7ky8u",
-      "title": "CoreWeave: When to sell stock bought at 64 USD?",
-      "url": "https://www.reddit.com/r/stocks/comments/1x7ky8u/coreweave_when_to_sell_stock_bought_at_64_usd/",
-      "score": 0,
-      "num_comments": 0,
-      "created_utc": 1792168324,
-      "first_seen_utc": 1792175948
-    },
-    {
-      "source": "reddit",
-      "subreddit": "investing",
-      "id": "1x7kt85",
-      "title": "Open a second brokerage account?",
-      "url": "https://www.reddit.com/r/investing/comments/1x7kt85/open_a_second_brokerage_account/",
-      "score": 0,
-      "num_comments": 0,
-      "created_utc": 1792168024,
-      "first_seen_utc": 1792192622
-    },
-    {
-      "source": "reddit",
-      "subreddit": "investing",
-      "id": "1x7ka9e",
-      "title": "How to sell VBIL without losing?",
-      "url": "https://www.reddit.com/r/investing/comments/1x7ka9e/how_to_sell_vbil_without_losing/",
-      "score": 0,
-      "num_comments": 0,
-      "created_utc": 1792166831,
-      "first_seen_utc": 1792192622
     }
   ]
 }
