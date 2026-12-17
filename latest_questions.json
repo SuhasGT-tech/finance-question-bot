@@ -1,7 +1,183 @@
 {
-  "generated_at": "2026-12-16T19:19:10.063277+00:00",
+  "generated_at": "2026-12-17T01:44:46.344002+00:00",
   "count": 5000,
   "questions": [
+    {
+      "source": "stocktwits",
+      "symbol": "NVDA",
+      "id": "671844820",
+      "title": "$NVDA                 Tomorrow starts the  early Santa Rally  \n                                              NVDA  is back !  Lets go USA  .  \nhttps://x.com/howardlutnick/status/2133042053911130466?a=oxmZP7MT2ertzzM6Cos&amp;s=20",
+      "url": "https://stocktwits.com/symbol/NVDA",
+      "score": 0,
+      "num_comments": 0,
+      "created_utc": "2026-12-17T01:39:57Z",
+      "first_seen_utc": 1797471886
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "SPY",
+      "id": "671844719",
+      "title": "$SPY https://youtube.com/shorts/boNwfNfaC34?is=WS797uGs24THqCfn\n$QQQ $DJT  Dementia dozy Donald talking about sleeping",
+      "url": "https://stocktwits.com/symbol/SPY",
+      "score": 2,
+      "num_comments": 0,
+      "created_utc": "2026-12-17T01:37:54Z",
+      "first_seen_utc": 1797471886
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "SPY",
+      "id": "671844663",
+      "title": "$SPY Are these rate cuts in the room with us right now ??",
+      "url": "https://stocktwits.com/symbol/SPY",
+      "score": 1,
+      "num_comments": 0,
+      "created_utc": "2026-12-17T01:36:36Z",
+      "first_seen_utc": 1797471886
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "SPY",
+      "id": "671844499",
+      "title": "$QQQ $SPY  ai  is  trash   \n \nhttps://www.youtube.com/watch?v=IxGn4EVIKSw",
+      "url": "https://stocktwits.com/symbol/SPY",
+      "score": 1,
+      "num_comments": 0,
+      "created_utc": "2026-12-17T01:33:12Z",
+      "first_seen_utc": 1797471886
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "SPY",
+      "id": "671844467",
+      "title": "$SPY $QQQ  retail keeps buying and hedge funds keep selling\u2026 \nhttps://youtube.com/shorts/L-dBAhaaogo?is=-ZipYyMP-nCpFN88",
+      "url": "https://stocktwits.com/symbol/SPY",
+      "score": 0,
+      "num_comments": 0,
+      "created_utc": "2026-12-17T01:32:21Z",
+      "first_seen_utc": 1797471886
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "BTC.X",
+      "id": "671844236",
+      "title": "$BTC.X wow another leg \ud83e\uddb5 up????",
+      "url": "https://stocktwits.com/symbol/BTC.X",
+      "score": 1,
+      "num_comments": 0,
+      "created_utc": "2026-12-17T01:27:17Z",
+      "first_seen_utc": 1797471886
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "TSLA",
+      "id": "671844225",
+      "title": "$TSLA  7:20 PM Dec 16, 2026  \nhttps://x.com/TeslaCharging/status/2133356688275386705?a=cZHJsk4g_g89irn86J4&amp;s=20",
+      "url": "https://stocktwits.com/symbol/TSLA",
+      "score": 2,
+      "num_comments": 0,
+      "created_utc": "2026-12-17T01:27:01Z",
+      "first_seen_utc": 1797471886
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "TSLA",
+      "id": "671843225",
+      "title": "$FFAI $NIO $RIVN $LCID $TSLA  \n\ud83d\ude33 \nhttps://youtube.com/shorts/Ls9smBoYCOo?is=Vt2yM96IFr9gjS4P",
+      "url": "https://stocktwits.com/symbol/TSLA",
+      "score": 2,
+      "num_comments": 0,
+      "created_utc": "2026-12-17T01:08:02Z",
+      "first_seen_utc": 1797471886
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "TSLA",
+      "id": "671841525",
+      "title": "$TSLA https://x.com/billackman/status/2133304419655819456?a=jMYfb8eU11HiDrMrXRM&amp;s=46 $SPCX",
+      "url": "https://stocktwits.com/symbol/TSLA",
+      "score": 4,
+      "num_comments": 0,
+      "created_utc": "2026-12-17T00:37:07Z",
+      "first_seen_utc": 1797471886
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "TSLA",
+      "id": "671841400",
+      "title": "$TSLA Really is a crazy flip \ud83d\ude43 \n\nCan you guys just get it over with and take this to $5 for me already?\n\nStop playing. Just indict him.",
+      "url": "https://stocktwits.com/symbol/TSLA",
+      "score": 1,
+      "num_comments": 0,
+      "created_utc": "2026-12-17T00:35:08Z",
+      "first_seen_utc": 1797471886
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "TSLA",
+      "id": "671838602",
+      "title": "$TSLA Who we be first to license FSD from Tesla?",
+      "url": "https://stocktwits.com/symbol/TSLA",
+      "score": 0,
+      "num_comments": 0,
+      "created_utc": "2026-12-16T23:40:37Z",
+      "first_seen_utc": 1797471886
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "TSLA",
+      "id": "671837409",
+      "title": "https://youtube.com/watch?v=i9RH1vW2EyA&amp;is=p1WywJkRq9EGoGqR\n$TSLA $SOXL $SOXX $QQQ \nSpaceX (SPCX) saw 75.8% put flow and is retesting a key supply zone with potential pullback/short risk unless it reclaims 160 (3:23-3:58, 6:36-7:27).\n\u2022 AMD and SMH drew bullish call flow (80.1% on AMD and 90% on SMH), with AMD showing a nearly 10% session gain and an inverse head-and-shoulders structure, while SMH forms a double bottom with a higher low (3:58-6:36).\n\u2022 NVIDIA is down 50% from its highs after filling a breakaway gap and failing to hold momentum, though sector bounces could still affect it short term (0:13-0:18, 7:27-9:08).\n\u2022 Tesla recorded 65.5% call flow over three days\u2014including a $6.6 million January OPEX 350 call print\u2014and held a long-term uptrend from April 2024 with upside levels noted around 350, 380, and the 390s (10:03-11:44).",
+      "url": "https://stocktwits.com/symbol/TSLA",
+      "score": 2,
+      "num_comments": 0,
+      "created_utc": "2026-12-16T23:21:37Z",
+      "first_seen_utc": 1797471886
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "TSLA",
+      "id": "671836686",
+      "title": "$TSLA saw 14.2M shares a day go off-exchange over five sessions to Wednesday (Dec 16), down 21% week over week (neutral). The decline was spread across the week, with three of five sessions under the 20-session average. What stands out: the stock rose 4.2% over the same five sessions, to $364, on 21 percent less off-exchange volume. \n \nTechnicals: moved under the 100-day, now above the price near $366.  \n \nSource: GTA Terminal from Global Traders Academy. \n \nRead the article for full details: \nhttps://globaltradersacademy.com/articles/tesla-tsla-dark-pools-near-normal-60-3-of-options-money-in-calls?utm_source=stocktwits&amp;utm_medium=social",
+      "url": "https://stocktwits.com/symbol/TSLA",
+      "score": 0,
+      "num_comments": 0,
+      "created_utc": "2026-12-16T23:10:46Z",
+      "first_seen_utc": 1797471886
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "TSLA",
+      "id": "671836529",
+      "title": "$SPY So buy calls right? $QQQ $TSLA $SPCX",
+      "url": "https://stocktwits.com/symbol/TSLA",
+      "score": 1,
+      "num_comments": 0,
+      "created_utc": "2026-12-16T23:08:39Z",
+      "first_seen_utc": 1797471886
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "AAPL",
+      "id": "671831321",
+      "title": "$AAPL worth shorting this?",
+      "url": "https://stocktwits.com/symbol/AAPL",
+      "score": 0,
+      "num_comments": 0,
+      "created_utc": "2026-12-16T21:52:13Z",
+      "first_seen_utc": 1797471886
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "AAPL",
+      "id": "671827546",
+      "title": "$AAPL options money split almost evenly today (Dec 16, through 3:06 PM ET), $301.2M on 485,191 contracts, and the largest trade was 20,368 calls expiring in June 2027 for about $23.7M (neutral). As for the stock, it was at $327 (down 0.2%). Figures exclude 0DTE contracts. \n \nTechnicals: over the 200-day at $310, under the 50-day at $346.  \n \nSource: GTA Terminal from Global Traders Academy. \n \nRead the article for full details: \nhttps://globaltradersacademy.com/articles/institutional-flow-in-apple-aapl-51-1-of-the-options-money-is-in-calls-dec-16?utm_source=stocktwits&amp;utm_medium=social",
+      "url": "https://stocktwits.com/symbol/AAPL",
+      "score": 0,
+      "num_comments": 0,
+      "created_utc": "2026-12-16T21:13:34Z",
+      "first_seen_utc": 1797471886
+    },
     {
       "source": "stocktwits",
       "symbol": "NVDA",
@@ -54825,182 +55001,6 @@
       "num_comments": 0,
       "created_utc": 1792342677,
       "first_seen_utc": 1792379284
-    },
-    {
-      "source": "stocktwits",
-      "symbol": "TSLA",
-      "id": "666793148",
-      "title": "$SPCX $TSLA $QQQ elon  and team when can we purchase optimus, there is one in tesla store in moncton nb, is it for sale?",
-      "url": "https://stocktwits.com/symbol/TSLA",
-      "score": 1,
-      "num_comments": 0,
-      "created_utc": "2026-10-18T16:54:57Z",
-      "first_seen_utc": 1792345786
-    },
-    {
-      "source": "reddit",
-      "subreddit": "investing",
-      "id": "1x983yr",
-      "title": "UK Gilts & Pensions - Leverage?",
-      "url": "https://www.reddit.com/r/investing/comments/1x983yr/uk_gilts_pensions_leverage/",
-      "score": 0,
-      "num_comments": 0,
-      "created_utc": 1792342462,
-      "first_seen_utc": 1792379284
-    },
-    {
-      "source": "reddit",
-      "subreddit": "stocks",
-      "id": "1x97wpm",
-      "title": "Tesla / Space X time to buy or to hold?",
-      "url": "https://www.reddit.com/r/stocks/comments/1x97wpm/tesla_space_x_time_to_buy_or_to_hold/",
-      "score": 0,
-      "num_comments": 0,
-      "created_utc": 1792341955,
-      "first_seen_utc": 1792345786
-    },
-    {
-      "source": "reddit",
-      "subreddit": "tax",
-      "id": "1x97um4",
-      "title": "4 years without filing, owe IRS about 280k, what are my options?",
-      "url": "https://www.reddit.com/r/tax/comments/1x97um4/4_years_without_filing_owe_irs_about_280k_what/",
-      "score": 0,
-      "num_comments": 0,
-      "created_utc": 1792341807,
-      "first_seen_utc": 1792411388
-    },
-    {
-      "source": "stocktwits",
-      "symbol": "AAPL",
-      "id": "666792804",
-      "title": "$AAPL anyone from Europe,  I just want to know if the protests are as bad as they look or is it blown out of proportion on social media?  Hopefully the Apple stores are not targets.",
-      "url": "https://stocktwits.com/symbol/AAPL",
-      "score": 0,
-      "num_comments": 0,
-      "created_utc": "2026-10-18T16:42:11Z",
-      "first_seen_utc": 1792345786
-    },
-    {
-      "source": "stocktwits",
-      "symbol": "TSLA",
-      "id": "666792654",
-      "title": "$TSLA   &amp;  $SPCX   \n \nWhere does your State rank on the list?  \n  \nWould you be better off with Tesla Solar Panels and a PowerWall System?  \n  \n\u2705",
-      "url": "https://stocktwits.com/symbol/TSLA",
-      "score": 1,
-      "num_comments": 0,
-      "created_utc": "2026-10-18T16:36:01Z",
-      "first_seen_utc": 1792345786
-    },
-    {
-      "source": "stocktwits",
-      "symbol": "AAPL",
-      "id": "666792589",
-      "title": "$AAPL: lost the serial number? You can still file the Apple Intelligence claim with your Apple Account email and the phone number tied to that iPhone. No receipt needed, $25 to $95 per device, claim by Dec 21. Open Class Actions.",
-      "url": "https://stocktwits.com/symbol/AAPL",
-      "score": 1,
-      "num_comments": 0,
-      "created_utc": "2026-10-18T16:33:27Z",
-      "first_seen_utc": 1792345786
-    },
-    {
-      "source": "reddit",
-      "subreddit": "personalfinance",
-      "id": "1x96yln",
-      "title": "Inheriting trust fund next week. Would my plans be a good idea? Which one(s) should I do?",
-      "url": "https://www.reddit.com/r/personalfinance/comments/1x96yln/inheriting_trust_fund_next_week_would_my_plans_be/",
-      "score": 0,
-      "num_comments": 0,
-      "created_utc": 1792339653,
-      "first_seen_utc": 1792345786
-    },
-    {
-      "source": "reddit",
-      "subreddit": "StockMarket",
-      "id": "1x96pf6",
-      "title": "AI stock growth driven by deregulatory environment?",
-      "url": "https://www.reddit.com/r/StockMarket/comments/1x96pf6/ai_stock_growth_driven_by_deregulatory_environment/",
-      "score": 0,
-      "num_comments": 0,
-      "created_utc": 1792339066,
-      "first_seen_utc": 1792363661
-    },
-    {
-      "source": "stocktwits",
-      "symbol": "TSLA",
-      "id": "666791416",
-      "title": "$TSLA  \nWhy do so many grifters come to the Tesler board to pump their worthless scammy penny stocks and shitcoins? Do they think every Tesler &quot;investor&quot;  is a mindless drone that will just buy any nonsense story put in front of them? \n.",
-      "url": "https://stocktwits.com/symbol/TSLA",
-      "score": 1,
-      "num_comments": 0,
-      "created_utc": "2026-10-18T15:47:14Z",
-      "first_seen_utc": 1792345786
-    },
-    {
-      "source": "stocktwits",
-      "symbol": "TSLA",
-      "id": "666791396",
-      "title": "$LUMN $SPCX $TSLA  New thought:\n\nWhat if fiber\u2019s biggest value to Starlink isn\u2019t carrying Starlink traffic?\n\nWhat if fiber becomes the ON-RAMP to the orbital laser network?\n\nSpaceX already offers private interconnection into Starlink and high-capacity transit over its laser mesh.\n\nNow add:\n\n\ud83d\ude97 Tesla edge compute  \n\ud83d\ude95 Robotaxi  \n\ud83e\udd16 Optimus  \n\ud83d\udda5\ufe0f xAI + outside DCs  \n\ud83d\udef0\ufe0f Starlink\n\nThat\u2019s distributed compute + distributed connectivity.\n\nIf Musk wants other carriers, enterprises and DCs using his space network, they need a way in and out.\n\nFiber + interconnection does that.\n\nMaybe $LUMN doesn\u2019t just help SpaceX reach Earth.\n\nMaybe it could help Earth reach SpaceX.",
-      "url": "https://stocktwits.com/symbol/TSLA",
-      "score": 2,
-      "num_comments": 0,
-      "created_utc": "2026-10-18T15:46:38Z",
-      "first_seen_utc": 1792345786
-    },
-    {
-      "source": "reddit",
-      "subreddit": "investing",
-      "id": "1x96ckq",
-      "title": "Be greedy when other people are fearful?",
-      "url": "https://www.reddit.com/r/investing/comments/1x96ckq/be_greedy_when_other_people_are_fearful/",
-      "score": 0,
-      "num_comments": 0,
-      "created_utc": 1792338197,
-      "first_seen_utc": 1792379284
-    },
-    {
-      "source": "stocktwits",
-      "symbol": "NVDA",
-      "id": "666791200",
-      "title": "$NVDA who\u2019s ready for this to be back at 230?",
-      "url": "https://stocktwits.com/symbol/NVDA",
-      "score": 11,
-      "num_comments": 0,
-      "created_utc": "2026-10-18T15:38:39Z",
-      "first_seen_utc": 1792345786
-    },
-    {
-      "source": "stocktwits",
-      "symbol": "NVDA",
-      "id": "666790935",
-      "title": "Would you say this administration is basically controlled by Israel? I&#39;m sure Bibi has enough dirt on Trump to pull his strings.\n$SPY $BTC.X $DJT $QQQ $NVDA",
-      "url": "https://stocktwits.com/symbol/NVDA",
-      "score": 5,
-      "num_comments": 0,
-      "created_utc": "2026-10-18T15:27:34Z",
-      "first_seen_utc": 1792345786
-    },
-    {
-      "source": "reddit",
-      "subreddit": "personalfinance",
-      "id": "1x95y4l",
-      "title": "I\u2019m 30 and stuck in a cycle of working hard, saving money, and losing it all. How do I break it?",
-      "url": "https://www.reddit.com/r/personalfinance/comments/1x95y4l/im_30_and_stuck_in_a_cycle_of_working_hard_saving/",
-      "score": 0,
-      "num_comments": 0,
-      "created_utc": 1792337183,
-      "first_seen_utc": 1792345786
-    },
-    {
-      "source": "stocktwits",
-      "symbol": "NVDA",
-      "id": "666790838",
-      "title": "$NVDA financing other AI companies for the chips?  When these companies will be able to pay?",
-      "url": "https://stocktwits.com/symbol/NVDA",
-      "score": 3,
-      "num_comments": 0,
-      "created_utc": "2026-10-18T15:24:09Z",
-      "first_seen_utc": 1792345786
     }
   ]
 }
