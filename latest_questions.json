@@ -1,7 +1,183 @@
 {
-  "generated_at": "2026-12-18T11:59:47.185144+00:00",
+  "generated_at": "2026-12-18T17:27:39.811167+00:00",
   "count": 5000,
   "questions": [
+    {
+      "source": "stocktwits",
+      "symbol": "NVDA",
+      "id": "672011002",
+      "title": "$NVDA Next stop $146?",
+      "url": "https://stocktwits.com/symbol/NVDA",
+      "score": 0,
+      "num_comments": 0,
+      "created_utc": "2026-12-18T17:23:37Z",
+      "first_seen_utc": 1797614859
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "NVDA",
+      "id": "672010979",
+      "title": "$NVDA  Broke higher on the 4 hour chart. $144-145 today? Possible.",
+      "url": "https://stocktwits.com/symbol/NVDA",
+      "score": 1,
+      "num_comments": 0,
+      "created_utc": "2026-12-18T17:23:28Z",
+      "first_seen_utc": 1797614859
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "NVDA",
+      "id": "672010896",
+      "title": "$QQQ $SPY $NVDA $MU \nhttps://youtu.be/fSGe9Fw8-WI?si=MYiVI5FucSs1gvXV",
+      "url": "https://stocktwits.com/symbol/NVDA",
+      "score": 1,
+      "num_comments": 0,
+      "created_utc": "2026-12-18T17:22:56Z",
+      "first_seen_utc": 1797614859
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "NVDA",
+      "id": "672010825",
+      "title": "$PLTR is up 5% today. The biggest flow leans the other way. \n \nAt 11:26 AM a $1.33 million golden sweep bought May $210 puts at the ask. Before that, two call sweeps of about $2.3 million each hit the bid on the April and June $210 calls. All a day after Michael Burry called Palantir a bubble stock. \n \nThe catch: the put buyer needs PLTR under $179.15 by May 21, about 12.5% below today&#39;s $204.65. \n \nHedging the rally, or calling the top? \n \n$NVDA $SNOW",
+      "url": "https://stocktwits.com/symbol/NVDA",
+      "score": 0,
+      "num_comments": 0,
+      "created_utc": "2026-12-18T17:22:26Z",
+      "first_seen_utc": 1797614859
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "SPY",
+      "id": "672010766",
+      "title": "$SPY so when is the dump on Friday?",
+      "url": "https://stocktwits.com/symbol/SPY",
+      "score": 0,
+      "num_comments": 0,
+      "created_utc": "2026-12-18T17:21:59Z",
+      "first_seen_utc": 1797614859
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "NVDA",
+      "id": "672010749",
+      "title": "$NVDA who is still bearish? \ud83e\udd23\ud83e\udd23",
+      "url": "https://stocktwits.com/symbol/NVDA",
+      "score": 0,
+      "num_comments": 0,
+      "created_utc": "2026-12-18T17:21:52Z",
+      "first_seen_utc": 1797614859
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "SPY",
+      "id": "672010739",
+      "title": "$SPY $GME $AMC $MMTLP \nCorruption. Zero CEO complaints. \n\nOnly $1.34 fine per violation, 9 years later \n\nhttps://youtu.be/q-QKAPi2IpY?is=nJiP4Vv4gEOUqTse",
+      "url": "https://stocktwits.com/symbol/SPY",
+      "score": 1,
+      "num_comments": 0,
+      "created_utc": "2026-12-18T17:21:46Z",
+      "first_seen_utc": 1797614859
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "SPY",
+      "id": "672010729",
+      "title": "$SPY says who? You? \ud83d\ude02",
+      "url": "https://stocktwits.com/symbol/SPY",
+      "score": 1,
+      "num_comments": 0,
+      "created_utc": "2026-12-18T17:21:44Z",
+      "first_seen_utc": 1797614859
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "TSLA",
+      "id": "672010702",
+      "title": "Traders put $235.8M into $TSLA contracts expiring today as of 11:25 AM ET, nearly all of it in calls (bullish). Those expiries were 68% of all options volume, on 927,023 contracts. In contracts, calls totaled 597,901 and puts 329,122. \n \nTechnicals: back above the 200 EMA, which now sits under the price around $379.  \n \nSource: GTA Terminal from Global Traders Academy. \n \nRead the article for full details: \nhttps://globaltradersacademy.com/articles?topic=0dte&amp;utm_source=stocktwits&amp;utm_medium=social",
+      "url": "https://stocktwits.com/symbol/TSLA",
+      "score": 0,
+      "num_comments": 0,
+      "created_utc": "2026-12-18T17:21:27Z",
+      "first_seen_utc": 1797614859
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "AAPL",
+      "id": "672010417",
+      "title": "$AAPL they still make phones?",
+      "url": "https://stocktwits.com/symbol/AAPL",
+      "score": 0,
+      "num_comments": 0,
+      "created_utc": "2026-12-18T17:19:24Z",
+      "first_seen_utc": 1797614859
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "BTC.X",
+      "id": "672009313",
+      "title": "$SPY $QQQ $BTC.X What is going on in Canada? Is India Canada\u2019s Israel or something?",
+      "url": "https://stocktwits.com/symbol/BTC.X",
+      "score": 1,
+      "num_comments": 0,
+      "created_utc": "2026-12-18T17:11:13Z",
+      "first_seen_utc": 1797614859
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "TSLA",
+      "id": "672008612",
+      "title": "$TSLA @aj4eva ? Where 388?",
+      "url": "https://stocktwits.com/symbol/TSLA",
+      "score": 0,
+      "num_comments": 0,
+      "created_utc": "2026-12-18T17:05:58Z",
+      "first_seen_utc": 1797614859
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "BTC.X",
+      "id": "672008402",
+      "title": "It seems fitting $KEEL would be testing a critical spot at $1.50 in it&#39;s first green week in 13 weeks.  Anyone remember September?  That was the last time it happened in 3 months!  It just needs to close over $1.24 to stay green and it look most likely.  Next week will tell the true story, real trend reversal or headed under $1?  $BTC.X $MARA $CLSK",
+      "url": "https://stocktwits.com/symbol/BTC.X",
+      "score": 2,
+      "num_comments": 0,
+      "created_utc": "2026-12-18T17:04:35Z",
+      "first_seen_utc": 1797614859
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "TSLA",
+      "id": "672008340",
+      "title": "$TSLA $GOOGL Tesla is traded at 400x their P/E ratio.  Four, hundred, times.  400 times.  Four hundred!  Don&#39;t try to convince me of its potential.  COMPETITION ALL OVER TESLA.  From EVs, to power grids, to robotaxis, to humanoids, ITS FULL OF COMPETITION.   \n \nEV sector is 85% of Tesla revenues ; to give you an idea, in the world, it was the no.1 EV maker/seller, as of today it&#39;s the 3th, $BYDDY $BYDDF took good care of Tesla, same for Hyundai which took no. 2 spot, soon the German group will take care of the 3th spot, and slowly slowly it will get to the 6 or 7th rank in the world.   \n \nPower grid?  Oh well... competition all over the place, it was once upon a time the only option or about the only option to charge your cars, as of today, there&#39;s a lot of competitors offering similar service. \n \nRobotaxis?  hahahahaha!  Robotaxis... and autonomous you say? hahahhahaha!  let me laugh.  WAYMO IS DOMINATING BY FAR.  BY FAR. \n \nHumanoids?  Competition again, by dozens.  Boston Dynamics is one example.",
+      "url": "https://stocktwits.com/symbol/TSLA",
+      "score": 0,
+      "num_comments": 0,
+      "created_utc": "2026-12-18T17:04:10Z",
+      "first_seen_utc": 1797614859
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "AAPL",
+      "id": "672008172",
+      "title": "$AAPL options leaned to calls today (Dec 18): about three-quarters of the $195.4M in premium went that way, on 296,652 contracts (bullish). As for the stock, it is at $338 (up 2.9%). Top of the tape: 8,416 calls expiring Dec 24, roughly $4.7M, mostly new positions. Figures exclude 0DTE contracts. \n \nTechnicals: climbed back above the 100 EMA at about $334.  \n \nSource: GTA Terminal from Global Traders Academy. \n \nRead the article for full details: \nhttps://globaltradersacademy.com/articles/institutional-flow-in-apple-aapl-79-4-of-the-options-money-is-in-calls?utm_source=stocktwits&amp;utm_medium=social",
+      "url": "https://stocktwits.com/symbol/AAPL",
+      "score": 0,
+      "num_comments": 0,
+      "created_utc": "2026-12-18T17:03:04Z",
+      "first_seen_utc": 1797614859
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "AAPL",
+      "id": "672007874",
+      "title": "$MSFT $93 million on one Microsoft call trade. \n \nAt 10:18 AM, 9,500 March $400 calls and 9,500 March $450 calls traded together. Then 2,000 more of the $400 calls printed at 11:11. Microsoft is up 2.5% after Citi trimmed its target but called the shares attractive for 2027. \n \nThe catch: the direction isn&#39;t visible. If it&#39;s a classic call spread (buy the $400, sell the $450), it maxes out at $50 per share in March, and Microsoft is sitting right on $450 today. \n \nSpread, roll, or a fund getting long for 2027? \n \n$AAPL $GOOGL",
+      "url": "https://stocktwits.com/symbol/AAPL",
+      "score": 1,
+      "num_comments": 0,
+      "created_utc": "2026-12-18T17:00:48Z",
+      "first_seen_utc": 1797614859
+    },
     {
       "source": "stocktwits",
       "symbol": "SPY",
@@ -54825,182 +55001,6 @@
       "num_comments": 0,
       "created_utc": 1792402844,
       "first_seen_utc": 1792411388
-    },
-    {
-      "source": "reddit",
-      "subreddit": "investing",
-      "id": "1x9r2z3",
-      "title": "How are cryptocurrencies not the dumbest thing ever?",
-      "url": "https://www.reddit.com/r/investing/comments/1x9r2z3/how_are_cryptocurrencies_not_the_dumbest_thing/",
-      "score": 0,
-      "num_comments": 0,
-      "created_utc": 1792397633,
-      "first_seen_utc": 1792411388
-    },
-    {
-      "source": "reddit",
-      "subreddit": "povertyfinance",
-      "id": "1x9q936",
-      "title": "Tips on how to keep the light bill as low as possible?",
-      "url": "https://www.reddit.com/r/povertyfinance/comments/1x9q936/tips_on_how_to_keep_the_light_bill_as_low_as/",
-      "score": 0,
-      "num_comments": 0,
-      "created_utc": 1792394456,
-      "first_seen_utc": 1792454946
-    },
-    {
-      "source": "stocktwits",
-      "symbol": "AAPL",
-      "id": "666813160",
-      "title": "$BB MiH, BlackBerry IVY customers are making moves. $AAPL  \n \nThat Foxconn? Yeah, and THAT BlackBerry. \n \nhttps://www.bloomberg.com/news/articles/2026-10-19/foxconn-buys-727-million-stake-in-mitsubishi-electric-unit-that-makes-ev-parts \n \n$AMZN already in the deal with IVY",
-      "url": "https://stocktwits.com/symbol/AAPL",
-      "score": 7,
-      "num_comments": 0,
-      "created_utc": "2026-10-19T07:19:33Z",
-      "first_seen_utc": 1792411388
-    },
-    {
-      "source": "reddit",
-      "subreddit": "dividends",
-      "id": "1x9pazf",
-      "title": "Are you buying PEP?",
-      "url": "https://www.reddit.com/r/dividends/comments/1x9pazf/are_you_buying_pep/",
-      "score": 0,
-      "num_comments": 0,
-      "created_utc": 1792390829,
-      "first_seen_utc": 1792435416
-    },
-    {
-      "source": "reddit",
-      "subreddit": "personalfinance",
-      "id": "1x9ojrq",
-      "title": "Term insurance online vs through an agent: is the cheaper online premium actually the same product?",
-      "url": "https://www.reddit.com/r/personalfinance/comments/1x9ojrq/term_insurance_online_vs_through_an_agent_is_the/",
-      "score": 0,
-      "num_comments": 0,
-      "created_utc": 1792388099,
-      "first_seen_utc": 1792411388
-    },
-    {
-      "source": "reddit",
-      "subreddit": "FinancialPlanning",
-      "id": "1x9npbr",
-      "title": "What other ways can help increase retirement income in 20 years?",
-      "url": "https://www.reddit.com/r/FinancialPlanning/comments/1x9npbr/what_other_ways_can_help_increase_retirement/",
-      "score": 0,
-      "num_comments": 0,
-      "created_utc": 1792385177,
-      "first_seen_utc": 1792411388
-    },
-    {
-      "source": "reddit",
-      "subreddit": "investing",
-      "id": "1x9na4j",
-      "title": "Explain to me like I'm a freshman: \"Investing at 5%\" , what does it actually mean?",
-      "url": "https://www.reddit.com/r/investing/comments/1x9na4j/explain_to_me_like_im_a_freshman_investing_at_5/",
-      "score": 0,
-      "num_comments": 0,
-      "created_utc": 1792383730,
-      "first_seen_utc": 1792411388
-    },
-    {
-      "source": "stocktwits",
-      "symbol": "SPY",
-      "id": "666809573",
-      "title": "$SPY World is burning \ud83d\udd25  and yet we pumping?",
-      "url": "https://stocktwits.com/symbol/SPY",
-      "score": 3,
-      "num_comments": 0,
-      "created_utc": "2026-10-19T03:00:32Z",
-      "first_seen_utc": 1792379284
-    },
-    {
-      "source": "stocktwits",
-      "symbol": "SPY",
-      "id": "666809458",
-      "title": "$SPY did Russia agree to what Trump says is happening!?  Trump is desperate and y\u2019all falling for the liar in chief over and over!  Deep red  by the end of the week!",
-      "url": "https://stocktwits.com/symbol/SPY",
-      "score": 1,
-      "num_comments": 0,
-      "created_utc": "2026-10-19T02:56:47Z",
-      "first_seen_utc": 1792379284
-    },
-    {
-      "source": "reddit",
-      "subreddit": "personalfinance",
-      "id": "1x9lpr0",
-      "title": "Selling a car and putting the earnings in a CD a good idea?",
-      "url": "https://www.reddit.com/r/personalfinance/comments/1x9lpr0/selling_a_car_and_putting_the_earnings_in_a_cd_a/",
-      "score": 0,
-      "num_comments": 0,
-      "created_utc": 1792378584,
-      "first_seen_utc": 1792379284
-    },
-    {
-      "source": "reddit",
-      "subreddit": "personalfinance",
-      "id": "1x9lpns",
-      "title": "Are my thoughts normal?",
-      "url": "https://www.reddit.com/r/personalfinance/comments/1x9lpns/are_my_thoughts_normal/",
-      "score": 0,
-      "num_comments": 0,
-      "created_utc": 1792378576,
-      "first_seen_utc": 1792379284
-    },
-    {
-      "source": "stocktwits",
-      "symbol": "SPY",
-      "id": "666809382",
-      "title": "$SPY Ukraine war is nearing its end. Massive oil from Russian bots will flood the market. Who would\u2019ve predicted this?",
-      "url": "https://stocktwits.com/symbol/SPY",
-      "score": 3,
-      "num_comments": 0,
-      "created_utc": "2026-10-19T02:53:34Z",
-      "first_seen_utc": 1792379284
-    },
-    {
-      "source": "stocktwits",
-      "symbol": "SPY",
-      "id": "666809377",
-      "title": "$QQQ $SPY clever but right?",
-      "url": "https://stocktwits.com/symbol/SPY",
-      "score": 3,
-      "num_comments": 0,
-      "created_utc": "2026-10-19T02:53:20Z",
-      "first_seen_utc": 1792379284
-    },
-    {
-      "source": "stocktwits",
-      "symbol": "AAPL",
-      "id": "666809359",
-      "title": "@hymix It should.   Pre earning optism.   Will wait for IBM and META&#39;s earnings before making a move.   Not for $AAPL though.  It ahould be red tomorrow.   Why? Because I have puts and $QQQ calls \ud83e\udd23",
-      "url": "https://stocktwits.com/symbol/AAPL",
-      "score": 1,
-      "num_comments": 0,
-      "created_utc": "2026-10-19T02:52:53Z",
-      "first_seen_utc": 1792379284
-    },
-    {
-      "source": "stocktwits",
-      "symbol": "SPY",
-      "id": "666809358",
-      "title": "$SPY $META why are liberals so violent and angry all the time?.. anyway, reported",
-      "url": "https://stocktwits.com/symbol/SPY",
-      "score": 5,
-      "num_comments": 0,
-      "created_utc": "2026-10-19T02:52:50Z",
-      "first_seen_utc": 1792379284
-    },
-    {
-      "source": "stocktwits",
-      "symbol": "BTC.X",
-      "id": "666809340",
-      "title": "$BTC.X  Trend Engine check into the new week: trend UP on 3-day bars. The flip level is $74,186.64, about 8.8% under the last 3-day close. A close below it flips the trend down. 2-day and 3-day both agree up, but the 2-week view is still down. This leg so far: 20 bars, +5.6%. Holds the line or comes back to test it? tradetus.com/trend-engine",
-      "url": "https://stocktwits.com/symbol/BTC.X",
-      "score": 0,
-      "num_comments": 0,
-      "created_utc": "2026-10-19T02:52:09Z",
-      "first_seen_utc": 1792379284
     }
   ]
 }
