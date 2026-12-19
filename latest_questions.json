@@ -1,7 +1,150 @@
 {
-  "generated_at": "2026-12-19T20:55:06.737202+00:00",
+  "generated_at": "2026-12-19T23:45:48.151099+00:00",
   "count": 5000,
   "questions": [
+    {
+      "source": "stocktwits",
+      "symbol": "BTC.X",
+      "id": "672077958",
+      "title": "$ETH.X $BTC.X Wrong about the read? Fine. If it&#39;s invalidated, you just play the next thing.  \n \nIf this, then that.  \n \nEverything on the screen is possible, and so is everything that isn&#39;t. \n \nDo you know your next move before your first one is wrong? \n \nClip from my free Sunday class.",
+      "url": "https://stocktwits.com/symbol/BTC.X",
+      "score": 0,
+      "num_comments": 0,
+      "created_utc": "2026-12-19T23:30:29Z",
+      "first_seen_utc": 1797723948
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "SPY",
+      "id": "672077864",
+      "title": "$IWM $QQQ $SPY $MU $ORCL \n \nEveryone is talking about the Nasdaq&#39;s 5.51% rally, but here&#39;s what deserves more attention. \n \nNasdaq stocks making new 52-week lows: \n \nWednesday \u2014 409 \nFriday \u2014 126 \n \nThat&#39;s a 69% decline in just two sessions. \n \nMeanwhile, the Russell 2000 remains 3.09% below its December 4 close. \n \nIs the market setting up for a rotation into small caps before year-end? \n \nhttps://stockreports.co/research/weekly-market-review-nasdaq-rally-small-caps-dec-19-2026",
+      "url": "https://stocktwits.com/symbol/SPY",
+      "score": 3,
+      "num_comments": 0,
+      "created_utc": "2026-12-19T23:24:15Z",
+      "first_seen_utc": 1797723948
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "SPY",
+      "id": "672077778",
+      "title": "10-year . What does anyone make of this while $SPY rallying? Above 5% again? Will SPY rally hold?",
+      "url": "https://stocktwits.com/symbol/SPY",
+      "score": 1,
+      "num_comments": 0,
+      "created_utc": "2026-12-19T23:18:19Z",
+      "first_seen_utc": 1797723948
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "NVDA",
+      "id": "672077564",
+      "title": "$SPCX $SPY $QQQ $NVDA \n\nI was right \n$ANT  piece of shit\n\nhttps://x.com/Haleeeemahh/status/2134189967890899392?s=19",
+      "url": "https://stocktwits.com/symbol/NVDA",
+      "score": 3,
+      "num_comments": 0,
+      "created_utc": "2026-12-19T23:07:27Z",
+      "first_seen_utc": 1797723948
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "SPY",
+      "id": "672077472",
+      "title": "Being nice I can get behind, but the market&#39;s idea of self sacrifice is buying somebody else&#39;s offers. On Dec 18, not today, flagged $SPY premium ran 97% calls, so the crowd was in a giving mood in one direction only. Full flow: https://optionsflowalerts.com/flow/SPY?ref=st&amp;tr=226096&amp;m=672077362",
+      "url": "https://stocktwits.com/symbol/SPY",
+      "score": 0,
+      "num_comments": 0,
+      "created_utc": "2026-12-19T23:00:47Z",
+      "first_seen_utc": 1797723948
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "NVDA",
+      "id": "672077444",
+      "title": "$NVDA  define huge pop $200? $160? $180?",
+      "url": "https://stocktwits.com/symbol/NVDA",
+      "score": 0,
+      "num_comments": 0,
+      "created_utc": "2026-12-19T22:59:10Z",
+      "first_seen_utc": 1797723948
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "SPY",
+      "id": "672077362",
+      "title": "$SPY okay so like side thought... what if we were all just exceptionally nice to people... wouldnt that work? like just be so self sacrificing and you get enjoyment from that? isnt that where you finally stop needing and finally start living? What if we weren\u2019t selfish? What could mankind accomplish then?",
+      "url": "https://stocktwits.com/symbol/SPY",
+      "score": 1,
+      "num_comments": 0,
+      "created_utc": "2026-12-19T22:54:19Z",
+      "first_seen_utc": 1797723948
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "TSLA",
+      "id": "672077320",
+      "title": "the conflict of interest angle is a sharp catch, and on Dec 18, not today, flagged $TSLA premium ran 72% calls, so the money trail wasn&#39;t hedging a China ban that session. The trades: https://optionsflowalerts.com/flow/TSLA?ref=st&amp;tr=225973&amp;m=672076720",
+      "url": "https://stocktwits.com/symbol/TSLA",
+      "score": 0,
+      "num_comments": 0,
+      "created_utc": "2026-12-19T22:51:41Z",
+      "first_seen_utc": 1797723948
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "NVDA",
+      "id": "672077257",
+      "title": "The 165 then 100 plan is a whole mood, and I feel the fud fatigue. On Dec 18, not today, flagged premium in $NVDA ran 96% calls, so the money trail wasn&#39;t leaning toward that trip to 100. The trades: https://optionsflowalerts.com/flow/NVDA?ref=st&amp;tr=226128&amp;m=672077174",
+      "url": "https://stocktwits.com/symbol/NVDA",
+      "score": 0,
+      "num_comments": 0,
+      "created_utc": "2026-12-19T22:47:49Z",
+      "first_seen_utc": 1797723948
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "NVDA",
+      "id": "672077132",
+      "title": "$NVDA 0% who would arrest him if DOJ won\u2019t?",
+      "url": "https://stocktwits.com/symbol/NVDA",
+      "score": 0,
+      "num_comments": 0,
+      "created_utc": "2026-12-19T22:41:23Z",
+      "first_seen_utc": 1797723948
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "TSLA",
+      "id": "672076325",
+      "title": "$TSLA Well that was quick. Judge ruled same day as the appeal hearing. Is this fraud? Well here it is in black and white. It&#39;s fraud \ud83d\ude02",
+      "url": "https://stocktwits.com/symbol/TSLA",
+      "score": 0,
+      "num_comments": 0,
+      "created_utc": "2026-12-19T22:01:49Z",
+      "first_seen_utc": 1797723948
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "TSLA",
+      "id": "672076263",
+      "title": "@StockedUp57  400 is the magnet now, $TSLA closing $393.50 friday puts it right in reach monday. if it tags 400 and holds above it into wed PCE, are you adding or taking some off at 405?",
+      "url": "https://stocktwits.com/symbol/TSLA",
+      "score": 0,
+      "num_comments": 0,
+      "created_utc": "2026-12-19T21:58:24Z",
+      "first_seen_utc": 1797723948
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "TSLA",
+      "id": "672075483",
+      "title": "$TSLA Robots will be 80% of Tesla&#39;s future!! 10k robots promised for 2025!?! Dojo Supercomputer promised for 2024. Crewed Mars landing promised for 2024. Lunar Tourism 2023. CO2-to-Rocket Fuel 2020.  4680 Million Mile Battery  in  2020. 25k Tesla 2020. 2nd gen Roadster in 2020. Solar roof tiles, 90 second battery swap, there&#39;s tons more but you get the picture, this dude is a compulsive liar.",
+      "url": "https://stocktwits.com/symbol/TSLA",
+      "score": 3,
+      "num_comments": 0,
+      "created_utc": "2026-12-19T21:18:04Z",
+      "first_seen_utc": 1797723948
+    },
     {
       "source": "stocktwits",
       "symbol": "SPY",
@@ -26,11 +169,11 @@
     },
     {
       "source": "stocktwits",
-      "symbol": "NVDA",
+      "symbol": "AAPL",
       "id": "672074711",
       "title": "$NVDA $MU $SOXL $PLTR $AAPL \n\nWhat stock picks is everyone holding and thinks will come back faster ?",
-      "url": "https://stocktwits.com/symbol/NVDA",
-      "score": 1,
+      "url": "https://stocktwits.com/symbol/AAPL",
+      "score": 6,
       "num_comments": 0,
       "created_utc": "2026-12-19T20:42:33Z",
       "first_seen_utc": 1797713706
@@ -283,7 +426,7 @@
       "id": "672071365",
       "title": "$NVDA here\u2019s why I am aggressive on NVDA\n$MU $AAPL $BB $SPCX \n\n\u201cThursday, Nvidia was trading at around $134 per share. If it were trading at Apple&#39;s current P/E valuation based on its past four quarters of earnings, that would price the stock at $350 per share. If we use next year&#39;s estimated earnings, that would price the stock at over $600 per share in 2028\u201d -Motley\n\nThe market ALWAYS has a way of \u201cfixing\u201d these major inconsistencies.\u201d A \u201cpenalty box\u201d mentality doesn\u2019t last long when there is Trillions to be made. Trump said $8T\u2026 do you think he is on hopium? No, he knows what going to happen when it corrects itself.\n\nIt will come, sooner than retail can react.\nGLTA NFA",
       "url": "https://stocktwits.com/symbol/AAPL",
-      "score": 10,
+      "score": 14,
       "num_comments": 0,
       "created_utc": "2026-12-19T18:09:52Z",
       "first_seen_utc": 1797713706
@@ -514,7 +657,7 @@
       "id": "672068247",
       "title": "$SPY A 9-DAY DOWNTREND recovered in just 3 DAYS \n \nIf only you paid attention to my REFERENCED post, you could have caught this move \n \nAre you STILL listening to the talking heads on here? \n \nAt some point, you have to ask yourself whether the noise you&#39;re consuming is actually helping you become a better trader. \n \nYou&#39;re doing yourself a HUGE DISSERVICE and sabotaging your own trading psychology every single day! \n \n$MSFT $AMZN $AAPL $TSLA",
       "url": "https://stocktwits.com/symbol/AAPL",
-      "score": 3,
+      "score": 4,
       "num_comments": 0,
       "created_utc": "2026-12-19T16:00:27Z",
       "first_seen_utc": 1797697926
@@ -54857,149 +55000,6 @@
       "score": 0,
       "num_comments": 0,
       "created_utc": "2026-10-20T08:07:08Z",
-      "first_seen_utc": 1792483961
-    },
-    {
-      "source": "stocktwits",
-      "symbol": "TSLA",
-      "id": "666894025",
-      "title": "Why buy ahead of a print you expect to be ugly? Sometimes the answer is the print is not the bet at all. The bet is that bad news is already in the price and anything less bad forces shorts to cover. That can work, but with $TSLA the options bill for being early is real, so timing matters more than being right on the story. P.S. Being right a week late still loses money in options. It is an annoying rule, but it is the rule.",
-      "url": "https://stocktwits.com/symbol/TSLA",
-      "score": 0,
-      "num_comments": 0,
-      "created_utc": "2026-10-20T07:59:52Z",
-      "first_seen_utc": 1792483961
-    },
-    {
-      "source": "stocktwits",
-      "symbol": "SPY",
-      "id": "666894012",
-      "title": "Agree with getting out of the way first on $SPY. On mornings like this the chart is not really the trade, the pricing is. If volatility gets bid up early, sellers get paid to take the other side, and you are short the one move everybody in the room is afraid of, so size has to stay honest. I would rather see the first range set itself before deciding anything. When I work index names like this I keep the full plan, the zone and the invalidation, at https://topoptionsalerts.com Do you sell into the first spike, or do you wait for it to fail first?",
-      "url": "https://stocktwits.com/symbol/SPY",
-      "score": 0,
-      "num_comments": 0,
-      "created_utc": "2026-10-20T07:58:39Z",
-      "first_seen_utc": 1792483961
-    },
-    {
-      "source": "stocktwits",
-      "symbol": "SPY",
-      "id": "666893971",
-      "title": "$SPY Worse than Nixon, LBJ and Herbert Hoover ??",
-      "url": "https://stocktwits.com/symbol/SPY",
-      "score": 2,
-      "num_comments": 0,
-      "created_utc": "2026-10-20T07:55:08Z",
-      "first_seen_utc": 1792483961
-    },
-    {
-      "source": "stocktwits",
-      "symbol": "SPY",
-      "id": "666893908",
-      "title": "$QQQ $SPY $IWM $DJT \n\nSo the 800K jobs announced were fake? \ud83e\udd14\ud83e\udd14",
-      "url": "https://stocktwits.com/symbol/SPY",
-      "score": 3,
-      "num_comments": 0,
-      "created_utc": "2026-10-20T07:49:07Z",
-      "first_seen_utc": 1792483961
-    },
-    {
-      "source": "reddit",
-      "subreddit": "personalfinance",
-      "id": "1xalqng",
-      "title": "Random wire transfer into my account. What do u do?",
-      "url": "https://www.reddit.com/r/personalfinance/comments/1xalqng/random_wire_transfer_into_my_account_what_do_u_do/",
-      "score": 0,
-      "num_comments": 0,
-      "created_utc": 1792481538,
-      "first_seen_utc": 1792483961
-    },
-    {
-      "source": "reddit",
-      "subreddit": "personalfinance",
-      "id": "1xalqh5",
-      "title": "Random wire transfer into my account. What do u do?",
-      "url": "https://www.reddit.com/r/personalfinance/comments/1xalqh5/random_wire_transfer_into_my_account_what_do_u_do/",
-      "score": 0,
-      "num_comments": 0,
-      "created_utc": 1792481518,
-      "first_seen_utc": 1792483961
-    },
-    {
-      "source": "stocktwits",
-      "symbol": "TSLA",
-      "id": "666893661",
-      "title": "$TSLA why is anyone buying this before the worst earnings ever?",
-      "url": "https://stocktwits.com/symbol/TSLA",
-      "score": 4,
-      "num_comments": 0,
-      "created_utc": "2026-10-20T07:26:53Z",
-      "first_seen_utc": 1792483961
-    },
-    {
-      "source": "stocktwits",
-      "symbol": "SPY",
-      "id": "666893640",
-      "title": "@viggizags two straight quarters of upside misses that wide on $SPY, at what point is that just stale estimates?",
-      "url": "https://stocktwits.com/symbol/SPY",
-      "score": 0,
-      "num_comments": 0,
-      "created_utc": "2026-10-20T07:25:02Z",
-      "first_seen_utc": 1792483961
-    },
-    {
-      "source": "stocktwits",
-      "symbol": "NVDA",
-      "id": "666893568",
-      "title": "$LUNR going to $8\n\nReports indicate SpaceX is seeking around $40 billion of new funding to buy $NVDA chips ($10 billion in loans + ~$30 billion in investment-grade debt).\n\nBut the real reason is likely this...\n\n28% SpaceX share unlock is triggered solely by the public release of SpaceX\u2019s Q3 2026 results.\n\nSo not only are we going to see 28% of shares hitting the market on October 22nd, but on Sunday October 25th an additional 7% of shares get unlocked as well.\n\nWhy is Elon rushing to unlock these insider shares?\n\nDoes he know a market crash is coming?  \ud83e\udd14\n\nLunr going to",
-      "url": "https://stocktwits.com/symbol/NVDA",
-      "score": 3,
-      "num_comments": 0,
-      "created_utc": "2026-10-20T07:15:51Z",
-      "first_seen_utc": 1792483961
-    },
-    {
-      "source": "stocktwits",
-      "symbol": "SPY",
-      "id": "666893502",
-      "title": "$QQQ $SPY . \n\nI wanted to point out a crucial historical shift in market dynamics. \n\nWhat makes this particularly interesting is the market movements influence human psychology, human psychology influences collective trading behavior, and that behavior can, in turn, influence market dynamics.\n\nWithout a doubt, I believe this market could serve as a valuable research project for academic institutions , universities and researchers , offering invaluable insights into behavioral finance and collective human psychology, emotions under pressure or stress .\n\nSo what\u2019s been changed? Number one is the \u201chuman psychology\u201d",
-      "url": "https://stocktwits.com/symbol/SPY",
-      "score": 2,
-      "num_comments": 0,
-      "created_utc": "2026-10-20T07:08:47Z",
-      "first_seen_utc": 1792483961
-    },
-    {
-      "source": "stocktwits",
-      "symbol": "TSLA",
-      "id": "666893355",
-      "title": "$TSLA \n \nMusk just said Optimus and Cybercab will be \u201cthe vast majority of Tesla\u2019s value.\u201d \n \nNot cars. \nNot energy. \nRobots + autonomous rides. \n \nThe market is still mostly pricing the car business. \nThe real debate is how fast that valuation shift actually happens. \n \nWhat\u2019s the bigger near-term proof point \u2014 Robotaxi utilization or Optimus production numbers?",
-      "url": "https://stocktwits.com/symbol/TSLA",
-      "score": 4,
-      "num_comments": 0,
-      "created_utc": "2026-10-20T06:52:51Z",
-      "first_seen_utc": 1792483961
-    },
-    {
-      "source": "stocktwits",
-      "symbol": "AAPL",
-      "id": "666893329",
-      "title": "$MU Imagine if $AAPL workers in US did that , what would Tim cook do?",
-      "url": "https://stocktwits.com/symbol/AAPL",
-      "score": 3,
-      "num_comments": 0,
-      "created_utc": "2026-10-20T06:50:30Z",
-      "first_seen_utc": 1792483961
-    },
-    {
-      "source": "stocktwits",
-      "symbol": "NVDA",
-      "id": "666893320",
-      "title": "$NVDA\n\nModal just said NVIDIA\u2019s new Vera CPU delivered up to 2x the throughput of comparable x86 chips on their AI agent workloads.\n\nAnother sign that the real fight in AI right now is still at the infrastructure layer \u2014 chips, power, and how many concurrent agents you can run efficiently.\n\nApplications are improving, but the capital is still flowing hardest into the foundation.\n\nHow long does this infrastructure-first phase last before the ROI conversation gets louder?",
-      "url": "https://stocktwits.com/symbol/NVDA",
-      "score": 5,
-      "num_comments": 0,
-      "created_utc": "2026-10-20T06:49:35Z",
       "first_seen_utc": 1792483961
     }
   ]
