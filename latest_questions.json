@@ -1,7 +1,183 @@
 {
-  "generated_at": "2026-12-19T03:48:07.557766+00:00",
+  "generated_at": "2026-12-19T11:30:02.198305+00:00",
   "count": 5000,
   "questions": [
+    {
+      "source": "stocktwits",
+      "symbol": "NVDA",
+      "id": "672063149",
+      "title": "$MU The 4 biggest option sweeps on Micron this week were all calls sold at the bid: 73.3 million in total. \n \nAll deep in-the-money calls (690 to 730 strikes), all in the days before Thursday&#39;s earnings. The biggest: 20.9 million of Feb 730 calls on Wednesday. MU closed Friday at 806.37. \n \nThe catch: a sale at the bid can open a short call or close a long one, so this may be holders cashing out, not bets against the stock. \n \nLocking in gains before the print, or someone capping the upside? \n \n$SNDK $NVDA",
+      "url": "https://stocktwits.com/symbol/NVDA",
+      "score": 0,
+      "num_comments": 0,
+      "created_utc": "2026-12-19T11:26:34Z",
+      "first_seen_utc": 1797679802
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "SPY",
+      "id": "672063005",
+      "title": "No trade is a pretty strong stance, especially when the stock is still holding above its 200D SMA, and on Dec 18, the $SPY options flow had 6.11M calls traded, with the biggest trade being $177M in calls. Source: https://optionsflowalerts.com/flow/SPY?ref=st&amp;tr=226096&amp;m=672062865",
+      "url": "https://stocktwits.com/symbol/SPY",
+      "score": 0,
+      "num_comments": 0,
+      "created_utc": "2026-12-19T11:08:46Z",
+      "first_seen_utc": 1797679802
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "BTC.X",
+      "id": "672063004",
+      "title": "$BTC.X I can go hack your grandma with a swarm of agents but you are worried about Bitcoin?\n\nI think we got our priorities wrong \n\nTell your loved ones a secret sound that you will make if they ever want to challenge the caller\n\nDon\u2019t use words as human nonsensical sounds are still hard for voice agents",
+      "url": "https://stocktwits.com/symbol/BTC.X",
+      "score": 2,
+      "num_comments": 0,
+      "created_utc": "2026-12-19T11:08:29Z",
+      "first_seen_utc": 1797679802
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "NVDA",
+      "id": "672062944",
+      "title": "$NVDA 72% of Nvidia&#39;s option premium this week went to puts: 4.48 billion in puts vs 1.73 billion in calls. \n \n85.6 billion in option premium traded Dec 14-18, split almost evenly (51% calls). Call-heavy: EWY 97%, IWM 78%, SPY 73%. SanDisk was the most put-heavy at 82%. \n \nThe catch: this counts every order, spreads and hedges included, so put money is not always a bet on a drop. \n \nBig holders hedging, or a real bet on more downside? \n \n$SNDK $SPY",
+      "url": "https://stocktwits.com/symbol/NVDA",
+      "score": 1,
+      "num_comments": 0,
+      "created_utc": "2026-12-19T10:58:05Z",
+      "first_seen_utc": 1797679802
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "BTC.X",
+      "id": "672062753",
+      "title": "$BTC.X how are you not FOMOing right now?",
+      "url": "https://stocktwits.com/symbol/BTC.X",
+      "score": 4,
+      "num_comments": 0,
+      "created_utc": "2026-12-19T10:32:58Z",
+      "first_seen_utc": 1797679802
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "BTC.X",
+      "id": "672062713",
+      "title": "$COIN Coinbase is up 3% on weekend perps while the S&amp;P 500 perp is up just 0.2%. \n \nThe COIN perp trades at 96.50 vs a 93.67 Friday close. Robinhood is up 2.3% at 74.82. Big tech sits between flat and +1%: GOOGL +1.07%, AMZN +0.98%, NVDA flat. \n \nThe catch: weekend perp trading is thin, so a few orders can move the price. Stocks only reopen Sunday 8 PM ET. \n \nDoes the bounce hold when real volume comes back Sunday night? \n \n$HOOD $BTC.X",
+      "url": "https://stocktwits.com/symbol/BTC.X",
+      "score": 1,
+      "num_comments": 0,
+      "created_utc": "2026-12-19T10:26:42Z",
+      "first_seen_utc": 1797679802
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "NVDA",
+      "id": "672062622",
+      "title": "$NVDA \nDespite political noise on Capitol Hill, Nvidia\u2019s underlying business remains fundamentally untouched and positioned to thrive. Even former Biden Assistant Attorney General Jonathan Kanter notes that Nvidia &quot;is going to largely be fine,&quot; framing the current hearings primarily as early political posturing ahead of the 2028 election cycle.\n\n\u2022 Political Theater vs. Business Reality: Lawmakers are using Nvidia\u2014the undisputed leader of the AI boom\u2014as a high-profile political &quot;punching bag&quot; to audition for 2028, creating short-term headlines and temporary stock price volatility rather than structural damage to its core demand.\n\nhttps://youtu.be/3teVMRd146Q?si=o4pUDgoBCzaGZA7B",
+      "url": "https://stocktwits.com/symbol/NVDA",
+      "score": 0,
+      "num_comments": 0,
+      "created_utc": "2026-12-19T10:09:17Z",
+      "first_seen_utc": 1797679802
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "BTC.X",
+      "id": "672062549",
+      "title": "$HYPE.X Hyperliquid is up 215% from its 52-week low. Bitcoin is up just 15% from its own. \n \nHYPE is 66.42 this morning vs a 21.09 low. Near is +181% and Uniswap +91%. The big caps are still hugging their lows: BTC 47,035 (+15%), ETH +26%, SOL +14%. \n \nThe catch: even the leader is still about 32% below its 97.19 high. \n \nIs the next leg led by the majors or the alts? \n \n$BTC.X $ETH.X",
+      "url": "https://stocktwits.com/symbol/BTC.X",
+      "score": 0,
+      "num_comments": 0,
+      "created_utc": "2026-12-19T09:57:27Z",
+      "first_seen_utc": 1797679802
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "SPY",
+      "id": "672062493",
+      "title": "$QQQ \n - Why 2027 is set to repeat the 2022 recession? \nEverything explained in one chart analysis. \ud83d\udc47 \n~ \nThat downward pointing Megaphone setup is what we call a &#39;Rabbit Hole&#39;.....it&#39;s the most treacherous. \n~ \nExpecting to see extreme head to toe swings......within the 540s and low 700s amplitude range.  \n~ \nStay low for most of 2027, find a bottom much later in the year, and breakout ATHs either at EOY or in 2028. \n~ \n$SPY $SPX",
+      "url": "https://stocktwits.com/symbol/SPY",
+      "score": 3,
+      "num_comments": 0,
+      "created_utc": "2026-12-19T09:49:51Z",
+      "first_seen_utc": 1797679802
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "SPY",
+      "id": "672062471",
+      "title": "$DJT $SPY George Floyd was a legitimate scum bag / terrible person?",
+      "url": "https://stocktwits.com/symbol/SPY",
+      "score": 1,
+      "num_comments": 0,
+      "created_utc": "2026-12-19T09:47:08Z",
+      "first_seen_utc": 1797679802
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "SPY",
+      "id": "672062348",
+      "title": "$SPY starts next week in positive gamma: Friday&#39;s close of 727.39 is about 4.84 above the 722.55 flip. \n \nHow to read the map: above the flip, dealer hedging tends to calm moves. The 750 call wall is often a ceiling, the 700 put wall often a floor, and max pain sits at 729. Options price a move of about 3.68 a day. \n \nThe catch: a close under 722.55 flips the regime, and then hedging tends to add to moves instead. \n \nQuiet holiday grind toward 729, or a test of the flip first? \n \n$SPX $QQQ",
+      "url": "https://stocktwits.com/symbol/SPY",
+      "score": 1,
+      "num_comments": 0,
+      "created_utc": "2026-12-19T09:26:17Z",
+      "first_seen_utc": 1797679802
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "NVDA",
+      "id": "672062157",
+      "title": "$NVDA Up 10% since our Dec 11 update, closing Friday at 141.22 on 1.7x normal volume. \n \nThat update dug into eight times earnings, three federal probes and a stop that fired. \n \nThe catch: even after the bounce it&#39;s still about 42% below its 243.37 high. \n \nCheap for once, or cheap for a reason? traderxresearch.com/reports/nvda-update7-eight-times-earnings-three-federal-probes-stop-fired \n \n$AMD $SMH",
+      "url": "https://stocktwits.com/symbol/NVDA",
+      "score": 1,
+      "num_comments": 0,
+      "created_utc": "2026-12-19T08:56:23Z",
+      "first_seen_utc": 1797679802
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "TSLA",
+      "id": "672061308",
+      "title": "$TSLA The SpaceX premium evaporated, then Tesla ripped 12.6% in five sessions. Friday&#39;s close: 393.33, up 4.6% on 1.6x normal volume. \n \nOur deep dive ran the numbers after merger talks ended Dec 7 over valuation, when the stock slid 17% in six sessions. \n \nThe catch: even after the rip it&#39;s still about 21% under its 498.83 high. \n \nPremium coming back or just a relief bounce? traderxresearch.com/reports/tsla-update-spacex-premium-evaporated-hold-buys-at-315-52 \n \n$SPCX $RIVN",
+      "url": "https://stocktwits.com/symbol/TSLA",
+      "score": 2,
+      "num_comments": 0,
+      "created_utc": "2026-12-19T06:56:31Z",
+      "first_seen_utc": 1797679802
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "TSLA",
+      "id": "672061050",
+      "title": "$ARKK Cathie Wood&#39;s flagship is up almost 10% since Dec 11, closing Friday at 76.70. \n \nOur deep dive found 22% of the fund sits in just two Musk companies, Tesla and SpaceX, and it moves about 2.1x the market. \n \nThe catch: even after the bounce it&#39;s still about 19% below its 94.82 high. \n \nInnovation fund or a Musk tracker? traderxresearch.com/reports/arkk-2-beta-fund-22-percent-two-musk-companies \n \n$TSLA $SPCX",
+      "url": "https://stocktwits.com/symbol/TSLA",
+      "score": 2,
+      "num_comments": 0,
+      "created_utc": "2026-12-19T06:25:55Z",
+      "first_seen_utc": 1797679802
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "AAPL",
+      "id": "672060773",
+      "title": "$AAPL After a six-day slide, Apple popped 2.7% into Friday&#39;s close at 337.76 on 3.4x its normal volume. \n \nOur deep-dive update asks the real question: did the pullback make Apple cheap, or just cheaper? \n \nThe catch: Friday was a monthly options expiration, so some of that volume is expirations, not conviction. \n \nReal bottom or a bounce to sell? traderxresearch.com/reports/aapl-update4-six-down-days-left-the-shelter-cheaper-not-cheap \n \n$MSFT $QQQ",
+      "url": "https://stocktwits.com/symbol/AAPL",
+      "score": 2,
+      "num_comments": 0,
+      "created_utc": "2026-12-19T05:57:40Z",
+      "first_seen_utc": 1797679802
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "TSLA",
+      "id": "672060287",
+      "title": "$TSLA https://x.com/niccruzpatane/status/2133967717795594680?a=4G9tRXDbhaMjJcKOYuY&amp;s=46",
+      "url": "https://stocktwits.com/symbol/TSLA",
+      "score": 0,
+      "num_comments": 0,
+      "created_utc": "2026-12-19T05:14:36Z",
+      "first_seen_utc": 1797679802
+    },
     {
       "source": "stocktwits",
       "symbol": "NVDA",
@@ -63,7 +239,7 @@
       "id": "672058611",
       "title": "What if everyone is valuing $HTZ as a rental car company while overlooking its potential as the physical backbone of autonomous transportation?\n\nThousands of locations. Global reach. Fleet expertise. Robotaxi operations already underway.\n\nImagine what $TSLA could do with that network.",
       "url": "https://stocktwits.com/symbol/TSLA",
-      "score": 2,
+      "score": 7,
       "num_comments": 0,
       "created_utc": "2026-12-19T03:28:25Z",
       "first_seen_utc": 1797652087
@@ -195,7 +371,7 @@
       "id": "672057432",
       "title": "$BB The main thing that makes this company stand out in a league of its own and makes it a pioneer of its infantile industry is its unique product, QNX. As an investor this is what you look for in a company to dominate or own a space. We aren&#39;t a copy cat, we aren&#39;t riding on the curtails of another company. We basically are the industry! We have a product uncomparable to any other and everyone uses and more want it. Why does $NVDA stand out? They have a unique product. Why does $TSLA stand out? Unique product. $MSFT, unique product. We are undervalued and overlooked. We are cooking now!",
       "url": "https://stocktwits.com/symbol/TSLA",
-      "score": 4,
+      "score": 7,
       "num_comments": 0,
       "created_utc": "2026-12-19T02:34:49Z",
       "first_seen_utc": 1797652087
@@ -206,7 +382,7 @@
       "id": "672056806",
       "title": "$FFAI $NIO $RIVN $LCID $TSLA  \nPerhaps EV and AI stonks just need a makeover? \ud83e\udd14 \nhttps://youtube.com/shorts/SamPZDFVZZ0?is=YSaUzIWIECrN0So9",
       "url": "https://stocktwits.com/symbol/TSLA",
-      "score": 3,
+      "score": 5,
       "num_comments": 0,
       "created_utc": "2026-12-19T02:08:03Z",
       "first_seen_utc": 1797652087
@@ -217,7 +393,7 @@
       "id": "672056509",
       "title": "Largest Companies by Market Cap: \n \n1. $AAPL - 4.91T \n2. $GOOGL - 3.47T \n3. $NVDA - 3.40T \n4. $MSFT - 3.36T \n5. $AMZN - 2.86T \n \nSee the entire list: https://stockanalysis.com/list/biggest-companies/?ref=saveontrading",
       "url": "https://stocktwits.com/symbol/AAPL",
-      "score": 3,
+      "score": 5,
       "num_comments": 0,
       "created_utc": "2026-12-19T01:57:12Z",
       "first_seen_utc": 1797652087
@@ -239,7 +415,7 @@
       "id": "672055479",
       "title": "$SPY I wonder if @Stocktwits plans to display the 24/7 prices eventually?  The casino is full time now boiz.  Options hours are going to be expanded further as well.  Yes I know they already were recently.  Even more is coming.  Lotta broke mfers about to be minted.  $QQQ $NVDA $AAPL",
       "url": "https://stocktwits.com/symbol/AAPL",
-      "score": 0,
+      "score": 1,
       "num_comments": 0,
       "created_utc": "2026-12-19T01:27:32Z",
       "first_seen_utc": 1797652087
@@ -54825,182 +55001,6 @@
       "num_comments": 0,
       "created_utc": 1792437038,
       "first_seen_utc": 1792483961
-    },
-    {
-      "source": "reddit",
-      "subreddit": "options",
-      "id": "1xa58ph",
-      "title": "Schwab says it can mark retail accounts below 390 as Professional at their discretion. Is that true?",
-      "url": "https://www.reddit.com/r/options/comments/1xa58ph/schwab_says_it_can_mark_retail_accounts_below_390/",
-      "score": 0,
-      "num_comments": 0,
-      "created_utc": 1792435393,
-      "first_seen_utc": 1792522563
-    },
-    {
-      "source": "stocktwits",
-      "symbol": "TSLA",
-      "id": "666860522",
-      "title": "$TSLA can someone fact check this logic?  Is there some momentum with SpaceX inclusion to S&amp;P",
-      "url": "https://stocktwits.com/symbol/TSLA",
-      "score": 0,
-      "num_comments": 0,
-      "created_utc": "2026-10-19T18:37:06Z",
-      "first_seen_utc": 1792435416
-    },
-    {
-      "source": "stocktwits",
-      "symbol": "SPY",
-      "id": "666860513",
-      "title": "$META You bought this a year ago and you are down 3.5% \n \nAnd the $SPY and $QQQ did what again?",
-      "url": "https://stocktwits.com/symbol/SPY",
-      "score": 1,
-      "num_comments": 0,
-      "created_utc": "2026-10-19T18:37:04Z",
-      "first_seen_utc": 1792435416
-    },
-    {
-      "source": "stocktwits",
-      "symbol": "BTC.X",
-      "id": "666860071",
-      "title": "$BTC.X 8/20 and 9/20 this year the price shot up around those dates. Think the 20th this month could be the same?? Hmmm\u2026.",
-      "url": "https://stocktwits.com/symbol/BTC.X",
-      "score": 2,
-      "num_comments": 0,
-      "created_utc": "2026-10-19T18:32:55Z",
-      "first_seen_utc": 1792435416
-    },
-    {
-      "source": "stocktwits",
-      "symbol": "NVDA",
-      "id": "666860024",
-      "title": "Like finding them big runners before they squeeze up?!   \n \nMake sure to click below. Best FREE group of bulls i know. Good people \u2764\ufe0f\u2b50 \n \nBanking on $NVDA dips",
-      "url": "https://stocktwits.com/symbol/NVDA",
-      "score": 1,
-      "num_comments": 0,
-      "created_utc": "2026-10-19T18:32:28Z",
-      "first_seen_utc": 1792435416
-    },
-    {
-      "source": "stocktwits",
-      "symbol": "AAPL",
-      "id": "666859446",
-      "title": "$AAPL \n\nNLOD!?\ud83c\udf83",
-      "url": "https://stocktwits.com/symbol/AAPL",
-      "score": 1,
-      "num_comments": 0,
-      "created_utc": "2026-10-19T18:27:52Z",
-      "first_seen_utc": 1792435416
-    },
-    {
-      "source": "stocktwits",
-      "symbol": "TSLA",
-      "id": "666859333",
-      "title": "$TSLA  \n \nThere it is. Market makers dropping it to the 365PIN into close \n \nYou all getting it now? nothing is organic",
-      "url": "https://stocktwits.com/symbol/TSLA",
-      "score": 7,
-      "num_comments": 0,
-      "created_utc": "2026-10-19T18:26:50Z",
-      "first_seen_utc": 1792435416
-    },
-    {
-      "source": "stocktwits",
-      "symbol": "TSLA",
-      "id": "666859304",
-      "title": "@TGLV The cult leftists don&#39;t care.  They blindly hate who they are told to hate by their cult leaders. \n \nIf Elon gave away $1B of his wealth... they would whine and say, &quot;why only $1B?&quot;.  $SPCX $TSLA",
-      "url": "https://stocktwits.com/symbol/TSLA",
-      "score": 2,
-      "num_comments": 0,
-      "created_utc": "2026-10-19T18:26:33Z",
-      "first_seen_utc": 1792435416
-    },
-    {
-      "source": "stocktwits",
-      "symbol": "BTC.X",
-      "id": "666859046",
-      "title": "$BTC.X trump stock is in free fall. how much BTC will they dump? $DJT $SPY",
-      "url": "https://stocktwits.com/symbol/BTC.X",
-      "score": 5,
-      "num_comments": 0,
-      "created_utc": "2026-10-19T18:24:26Z",
-      "first_seen_utc": 1792435416
-    },
-    {
-      "source": "stocktwits",
-      "symbol": "TSLA",
-      "id": "666858810",
-      "title": "$SPCX what do you all think fair value is here? $25/share? Maybe $26 when he merges $TSLA?",
-      "url": "https://stocktwits.com/symbol/TSLA",
-      "score": 3,
-      "num_comments": 0,
-      "created_utc": "2026-10-19T18:22:24Z",
-      "first_seen_utc": 1792435416
-    },
-    {
-      "source": "reddit",
-      "subreddit": "FinancialPlanning",
-      "id": "1xa4nmw",
-      "title": "Average Retirement savings for under 60?",
-      "url": "https://www.reddit.com/r/FinancialPlanning/comments/1xa4nmw/average_retirement_savings_for_under_60/",
-      "score": 0,
-      "num_comments": 0,
-      "created_utc": 1792434124,
-      "first_seen_utc": 1792505226
-    },
-    {
-      "source": "stocktwits",
-      "symbol": "TSLA",
-      "id": "666858569",
-      "title": "$TSLA they did call out the upside, not surprised to see tesla moving in the way it does https://youtu.be/gxdBFUGINok?is=7077EjgBkTFMC0TW",
-      "url": "https://stocktwits.com/symbol/TSLA",
-      "score": 1,
-      "num_comments": 0,
-      "created_utc": "2026-10-19T18:20:09Z",
-      "first_seen_utc": 1792435416
-    },
-    {
-      "source": "stocktwits",
-      "symbol": "BTC.X",
-      "id": "666858523",
-      "title": "$BTC.X there has never been a more elegant mechanism ever invented to rip off retail more than Bitcoin. Think about it. What is the bid/ask spread? What about the prediction markets.I&#39;ve made serious money on this garbage...but there is no longstanding value. Saylor will be the next moviepass...only in longer duration.",
-      "url": "https://stocktwits.com/symbol/BTC.X",
-      "score": 0,
-      "num_comments": 0,
-      "created_utc": "2026-10-19T18:19:47Z",
-      "first_seen_utc": 1792435416
-    },
-    {
-      "source": "reddit",
-      "subreddit": "stocks",
-      "id": "1xa4apw",
-      "title": "Elon Musk, SpaceX. Gift to kids. Will other billionaires follow?",
-      "url": "https://www.reddit.com/r/stocks/comments/1xa4apw/elon_musk_spacex_gift_to_kids_will_other/",
-      "score": 0,
-      "num_comments": 0,
-      "created_utc": 1792433339,
-      "first_seen_utc": 1792454946
-    },
-    {
-      "source": "stocktwits",
-      "symbol": "BTC.X",
-      "id": "666857285",
-      "title": "$BTC.X here we go? \ud83d\ude02",
-      "url": "https://stocktwits.com/symbol/BTC.X",
-      "score": 1,
-      "num_comments": 0,
-      "created_utc": "2026-10-19T18:07:42Z",
-      "first_seen_utc": 1792435416
-    },
-    {
-      "source": "reddit",
-      "subreddit": "options",
-      "id": "1xa3zta",
-      "title": "Historical premium data?",
-      "url": "https://www.reddit.com/r/options/comments/1xa3zta/historical_premium_data/",
-      "score": 0,
-      "num_comments": 0,
-      "created_utc": 1792432687,
-      "first_seen_utc": 1792505226
     }
   ]
 }
