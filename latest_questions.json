@@ -1,7 +1,139 @@
 {
-  "generated_at": "2026-12-22T13:29:07.646056+00:00",
+  "generated_at": "2026-12-22T20:43:04.663641+00:00",
   "count": 5000,
   "questions": [
+    {
+      "source": "stocktwits",
+      "symbol": "BTC.X",
+      "id": "672254548",
+      "title": "$BTC.X $ETH.X yall calling this a big fat dildo? bears said hold my beer",
+      "url": "https://stocktwits.com/symbol/BTC.X",
+      "score": 1,
+      "num_comments": 0,
+      "created_utc": "2026-12-22T20:39:08Z",
+      "first_seen_utc": 1797972184
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "SPY",
+      "id": "672254472",
+      "title": "$DIA $IWM $QQQ $SOXX $SPY Recession for who exactly?? We\u2019ve been in a K-Shaped economy for the past 5 years. One group with minimal assets and at the lower end of the K, have already been in a recession. That leaves only one group, the ones who own significant amounts of assets? Or maybe we will plunge the first group into an even worse recession by going back to surpass all time highs as quickly as possible? Someone always loses when tough decisions like this have to be made",
+      "url": "https://stocktwits.com/symbol/SPY",
+      "score": 0,
+      "num_comments": 0,
+      "created_utc": "2026-12-22T20:38:14Z",
+      "first_seen_utc": 1797972184
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "AAPL",
+      "id": "672253502",
+      "title": "$AAPL red to green?",
+      "url": "https://stocktwits.com/symbol/AAPL",
+      "score": 1,
+      "num_comments": 0,
+      "created_utc": "2026-12-22T20:28:42Z",
+      "first_seen_utc": 1797972184
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "TSLA",
+      "id": "672253471",
+      "title": "$SPCX caught Starship at 2:46 PM. 18 minutes later, a 4.4 million dollar call order hit the bid. \n \n565 of the Jan 2028 80 calls, filled at the bid. That usually means someone is selling, right into a historic moment. \n \nThe catch: it could just be someone closing an old position. And price is still parked on 150, the biggest call strike. \n \nSell the news, or does it break 150 tomorrow? $TSLA $RKLB",
+      "url": "https://stocktwits.com/symbol/TSLA",
+      "score": 3,
+      "num_comments": 0,
+      "created_utc": "2026-12-22T20:28:15Z",
+      "first_seen_utc": 1797972184
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "TSLA",
+      "id": "672253203",
+      "title": "$FFAI $NIO $RIVN $LCID $TSLA  \n\ud83d\ude80\ud83d\ude80\ud83d\ude80\ud83d\ude80\ud83d\ude80  \nhttps://youtube.com/shorts/Bkhk-Q_NZB4?is=8JAJjVX-y7tnxr3q",
+      "url": "https://stocktwits.com/symbol/TSLA",
+      "score": 1,
+      "num_comments": 0,
+      "created_utc": "2026-12-22T20:25:32Z",
+      "first_seen_utc": 1797972184
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "TSLA",
+      "id": "672252544",
+      "title": "$SPCX $TSLA https://x.com/maganewsxcn9x/status/2135414443710292267?a=-chvxzVnYTRWaJ9pWcY&amp;s=46",
+      "url": "https://stocktwits.com/symbol/TSLA",
+      "score": 1,
+      "num_comments": 0,
+      "created_utc": "2026-12-22T20:18:37Z",
+      "first_seen_utc": 1797972184
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "AAPL",
+      "id": "672251753",
+      "title": "5 option trades closed in the last 3 trading days. 4 winners, 1 loser:\n\n\u2022 $AAPL 327.5 call: +106%\n\u2022 $ANT 144 put: +78%\n\u2022 $SPCX 152.5 put: +72%\n\u2022 $SMH 460 call: +35%, same day\n\u2022 $NKE 33.5 call: -96%\n\nThe work behind trades like these starts before the open. That is what the Opening Bell Desk is for:\n\n\u2022 Live pre-market call at 9:00 AM New York, Monday, Wednesday and Friday\n\u2022 Key levels and stocks to watch posted in the group after each call\n\u2022 Real-time support during the US session\n\u2022 3 months of All-Access tools and research\n\nThe founding group is capped at 20 seats:\nhttps://impulsealpha.com/opening-bell-desk/?utm_source=stocktwits&amp;utm_medium=social&amp;utm_campaign=opening_bell_desk",
+      "url": "https://stocktwits.com/symbol/AAPL",
+      "score": 0,
+      "num_comments": 0,
+      "created_utc": "2026-12-22T20:10:20Z",
+      "first_seen_utc": 1797972184
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "TSLA",
+      "id": "672251712",
+      "title": "$TSLA More rate hike on the table, what do you expect?",
+      "url": "https://stocktwits.com/symbol/TSLA",
+      "score": 0,
+      "num_comments": 0,
+      "created_utc": "2026-12-22T20:09:55Z",
+      "first_seen_utc": 1797972184
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "TSLA",
+      "id": "672251626",
+      "title": "$TSLA why does it continue to outperform market year after year despite bad news?\n\nNo SpaceX merger (publicity said it\u2019s overpriced)\nBlue house and congress\nCompetition and regulation\nPoor earnings growth",
+      "url": "https://stocktwits.com/symbol/TSLA",
+      "score": 0,
+      "num_comments": 0,
+      "created_utc": "2026-12-22T20:08:49Z",
+      "first_seen_utc": 1797972184
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "AAPL",
+      "id": "672250801",
+      "title": "In $AAPL in 1997 price adjusted at 0.15c,.. what reality check would you like to share with us $AAPL SH? \n \n&amp; please make it fast, we SH got a reality all our own so,.. \n \n$QQQ $GOOGL $AMZN $$SPY",
+      "url": "https://stocktwits.com/symbol/AAPL",
+      "score": 1,
+      "num_comments": 0,
+      "created_utc": "2026-12-22T19:59:15Z",
+      "first_seen_utc": 1797972184
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "AAPL",
+      "id": "672249290",
+      "title": "$AAPL Why? \n \n\ud83d\udc47",
+      "url": "https://stocktwits.com/symbol/AAPL",
+      "score": 0,
+      "num_comments": 0,
+      "created_utc": "2026-12-22T19:44:15Z",
+      "first_seen_utc": 1797972184
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "AAPL",
+      "id": "672235971",
+      "title": "Biggest $AAPL options trade today (Dec 22): 13,951 puts expiring Dec 23, about $3.1M; the full $95.8M in premium on 357,456 contracts was close to even (neutral). As for the stock, it is at $342, down 0.1%. Figures exclude 0DTE contracts. \n \nTechnicals: a step under the 50 EMA, near $342.  \n \nSource: GTA Terminal from Global Traders Academy. \n \nRead the article for full details: \nhttps://globaltradersacademy.com/articles/institutional-flow-in-apple-aapl-50-3-of-the-options-money-is-in-puts?utm_source=stocktwits&amp;utm_medium=social",
+      "url": "https://stocktwits.com/symbol/AAPL",
+      "score": 0,
+      "num_comments": 0,
+      "created_utc": "2026-12-22T17:30:24Z",
+      "first_seen_utc": 1797972184
+    },
     {
       "source": "stocktwits",
       "symbol": "NVDA",
@@ -54868,138 +55000,6 @@
       "score": 1,
       "num_comments": 0,
       "created_utc": "2026-10-21T20:55:43Z",
-      "first_seen_utc": 1792617338
-    },
-    {
-      "source": "stocktwits",
-      "symbol": "AAPL",
-      "id": "667059730",
-      "title": "$AAPL Friday is the day i guess? many are saying no Duos available in-store",
-      "url": "https://stocktwits.com/symbol/AAPL",
-      "score": 1,
-      "num_comments": 0,
-      "created_utc": "2026-10-21T20:54:36Z",
-      "first_seen_utc": 1792617338
-    },
-    {
-      "source": "stocktwits",
-      "symbol": "NVDA",
-      "id": "667059711",
-      "title": "Why lean 215 first? Between your two lines, premium just bleeds while price drifts. The read only gets interesting at $NVDA 229",
-      "url": "https://stocktwits.com/symbol/NVDA",
-      "score": 0,
-      "num_comments": 0,
-      "created_utc": "2026-10-21T20:54:27Z",
-      "first_seen_utc": 1792617338
-    },
-    {
-      "source": "stocktwits",
-      "symbol": "SPY",
-      "id": "667059652",
-      "title": "$SPY \ud83c\udfaf **$SPY Gamma Recap \u2014 10/21** \n \n**Another money day for the morning map.** \n \nRoadmap: \n \n**Hold 770/771 \u2192 773 \u2192 774 upper EM**   \n**Lose 770 \u2192 768/767 lower EM** \n \nWhat happened? \n \n\ud83d\udfe0 **770/771 held after the opening volatility**   \n\ud83d\udfe2 Buyers reclaimed 772   \n\ud83c\udfaf **773\u2013774 upper-EM zone tagged**   \n\ud83d\udd34 SPY repeatedly struggled around **774+** before the late pullback   \n\ud83d\udccd Price recovered again and finished around **773** \n \nThe key wasn\u2019t chasing the opening move \u2014 it was knowing where the upside was likely to run into resistance. \n \n**Pivot held \u2192 773 reached \u2192 upper EM tested \u2192 reaction.** \n \nThe morning map gave us the destination before price got there. \n \n**Another clean level-to-level day for Constant Gamma. \ud83c\udfaf**",
-      "url": "https://stocktwits.com/symbol/SPY",
-      "score": 2,
-      "num_comments": 0,
-      "created_utc": "2026-10-21T20:53:49Z",
-      "first_seen_utc": 1792617338
-    },
-    {
-      "source": "stocktwits",
-      "symbol": "BTC.X",
-      "id": "667059184",
-      "title": "$BTC.X super bullish!!! \ud83d\ude80\nhttps://x.com/watcherguru/status/2112999915962146924?s=46&amp;t=ulhxcKgXPsdicm7BpX8v8Q",
-      "url": "https://stocktwits.com/symbol/BTC.X",
-      "score": 3,
-      "num_comments": 0,
-      "created_utc": "2026-10-21T20:49:09Z",
-      "first_seen_utc": 1792617338
-    },
-    {
-      "source": "stocktwits",
-      "symbol": "BTC.X",
-      "id": "667058755",
-      "title": "$BTC.X   How are the bitcoin bebes doing tonight!?",
-      "url": "https://stocktwits.com/symbol/BTC.X",
-      "score": 2,
-      "num_comments": 0,
-      "created_utc": "2026-10-21T20:45:07Z",
-      "first_seen_utc": 1792617338
-    },
-    {
-      "source": "stocktwits",
-      "symbol": "AAPL",
-      "id": "667058654",
-      "title": "Why insist on above 345 for those $AAPL puts? That one detail matters more than the put idea itself. Above that line you are paying for protection while the stock still has room to fail from strength, instead of chasing weakness after everyone else sees it. If price cannot stay above it, the hedge has a clean reason. If it holds and keeps pushing, you know the put is a cost, not a conviction trade, and you can size it that way. That distinction keeps a hedge from quietly becoming the whole position.",
-      "url": "https://stocktwits.com/symbol/AAPL",
-      "score": 1,
-      "num_comments": 0,
-      "created_utc": "2026-10-21T20:44:20Z",
-      "first_seen_utc": 1792617338
-    },
-    {
-      "source": "stocktwits",
-      "symbol": "NVDA",
-      "id": "667058123",
-      "title": "$META  $NVDA $VRT  \n \nHope everyone is having fun!  How would you like to be a quantard trading firm with 10 shitheads trading META short all day?   lmao",
-      "url": "https://stocktwits.com/symbol/NVDA",
-      "score": 2,
-      "num_comments": 0,
-      "created_utc": "2026-10-21T20:39:39Z",
-      "first_seen_utc": 1792617338
-    },
-    {
-      "source": "stocktwits",
-      "symbol": "BTC.X",
-      "id": "667057189",
-      "title": "$BTC.X should rip with meta and Tesla earnings?",
-      "url": "https://stocktwits.com/symbol/BTC.X",
-      "score": 0,
-      "num_comments": 0,
-      "created_utc": "2026-10-21T20:32:31Z",
-      "first_seen_utc": 1792617338
-    },
-    {
-      "source": "reddit",
-      "subreddit": "investing",
-      "id": "1xbybj5",
-      "title": "Interest rate impact on utility stocks?",
-      "url": "https://www.reddit.com/r/investing/comments/1xbybj5/interest_rate_impact_on_utility_stocks/",
-      "score": 0,
-      "num_comments": 0,
-      "created_utc": 1792614158,
-      "first_seen_utc": 1792638663
-    },
-    {
-      "source": "reddit",
-      "subreddit": "tax",
-      "id": "1xby2ge",
-      "title": "How much experience does an entry-level tax preparer really need?",
-      "url": "https://www.reddit.com/r/tax/comments/1xby2ge/how_much_experience_does_an_entrylevel_tax/",
-      "score": 0,
-      "num_comments": 0,
-      "created_utc": 1792613579,
-      "first_seen_utc": 1792725369
-    },
-    {
-      "source": "stocktwits",
-      "symbol": "NVDA",
-      "id": "667055961",
-      "title": "$NVDA high of the day close?",
-      "url": "https://stocktwits.com/symbol/NVDA",
-      "score": 2,
-      "num_comments": 0,
-      "created_utc": "2026-10-21T19:56:25Z",
-      "first_seen_utc": 1792617338
-    },
-    {
-      "source": "stocktwits",
-      "symbol": "NVDA",
-      "id": "667055868",
-      "title": "$NVDA so are we going to just top out at around 260 before the next ER or are we going to have one of those runs of old (way up)back when i got into it over two years ago?",
-      "url": "https://stocktwits.com/symbol/NVDA",
-      "score": 2,
-      "num_comments": 0,
-      "created_utc": "2026-10-21T19:55:50Z",
       "first_seen_utc": 1792617338
     }
   ]
