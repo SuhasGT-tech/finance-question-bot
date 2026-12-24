@@ -1,7 +1,194 @@
 {
-  "generated_at": "2026-12-24T01:11:05.888699+00:00",
+  "generated_at": "2026-12-24T09:51:06.170985+00:00",
   "count": 5000,
   "questions": [
+    {
+      "source": "stocktwits",
+      "symbol": "NVDA",
+      "id": "672367119",
+      "title": "$QQQ $ANT $NVDA $SPY - pyramid business - $NVDA will go bankrupt- if CEO found Chinese spy .. ?",
+      "url": "https://stocktwits.com/symbol/NVDA",
+      "score": 0,
+      "num_comments": 0,
+      "created_utc": "2026-12-24T09:46:09Z",
+      "first_seen_utc": 1798105866
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "TSLA",
+      "id": "672367118",
+      "title": "@TSLAxSPCX  merry christmas lol. half session today so that 395 close is gonna be on fumes either way. i&#39;m holding, not chasing. you scaling out if it tags 400 monday or letting it run? $TSLA",
+      "url": "https://stocktwits.com/symbol/TSLA",
+      "score": 0,
+      "num_comments": 0,
+      "created_utc": "2026-12-24T09:46:09Z",
+      "first_seen_utc": 1798105866
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "NVDA",
+      "id": "672367092",
+      "title": "@azazelhazel  yeah thin liquidity on a christmas eve half session makes every move look bigger than it is. i&#39;m not adding into that, just holding what i&#39;ve got. you trimming into it or waiting for friday volume? $NVDA",
+      "url": "https://stocktwits.com/symbol/NVDA",
+      "score": 0,
+      "num_comments": 0,
+      "created_utc": "2026-12-24T09:44:32Z",
+      "first_seen_utc": 1798105866
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "SPY",
+      "id": "672367065",
+      "title": "@swingFTW  ha, that&#39;s basically my plan for today. christmas eve half session, thin volume, i&#39;m just holding and not overtrading it. you riding it into friday or trimming a bit before the close? $SPY",
+      "url": "https://stocktwits.com/symbol/SPY",
+      "score": 0,
+      "num_comments": 0,
+      "created_utc": "2026-12-24T09:42:54Z",
+      "first_seen_utc": 1798105866
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "SPY",
+      "id": "672366783",
+      "title": "$SPY STOCK MARKET WARNING: DON&#39;T IGNORE THIS! \n \nhttps://www.youtube.com/watch?v=gGw-EvGDouI",
+      "url": "https://stocktwits.com/symbol/SPY",
+      "score": 0,
+      "num_comments": 0,
+      "created_utc": "2026-12-24T09:26:00Z",
+      "first_seen_utc": 1798105866
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "BTC.X",
+      "id": "672366349",
+      "title": "$BTC.X Is this it? The 4-year cycle finally kicking in?",
+      "url": "https://stocktwits.com/symbol/BTC.X",
+      "score": 1,
+      "num_comments": 0,
+      "created_utc": "2026-12-24T08:52:48Z",
+      "first_seen_utc": 1798105866
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "SPY",
+      "id": "672366341",
+      "title": "$SPY last year&#39;s christmas eve chart for spy, santa rally?",
+      "url": "https://stocktwits.com/symbol/SPY",
+      "score": 2,
+      "num_comments": 0,
+      "created_utc": "2026-12-24T08:52:09Z",
+      "first_seen_utc": 1798105866
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "SPY",
+      "id": "672366294",
+      "title": "No more chasing random alerts or forcing bad trades in 2027.\n\nClean setups, clear risk, consistent 10% to 20% swings, and alerts hitting your phone like a text.\n\nWho&#39;s locking in with us next year?\n\nhttps://cmqc.io/st\n\n$SPY $QQQ $NVDA",
+      "url": "https://stocktwits.com/symbol/SPY",
+      "score": 2,
+      "num_comments": 0,
+      "created_utc": "2026-12-24T08:48:30Z",
+      "first_seen_utc": 1798105866
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "TSLA",
+      "id": "672365681",
+      "title": "@ZeroBalance  a $400 close would be a pretty nice christmas present for $TSLA holders. are you holding through the half session hoping for it, or would you trim if it pops up there?",
+      "url": "https://stocktwits.com/symbol/TSLA",
+      "score": 1,
+      "num_comments": 0,
+      "created_utc": "2026-12-24T07:50:26Z",
+      "first_seen_utc": 1798105866
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "TSLA",
+      "id": "672364742",
+      "title": "$TSLA Only the owner can operate the cybercab????  It can only be driven in geofenced areas????  You have to maintain your own insurance even though you are not driving????? \n \nNO ONE IS GOING TO BUY THIS \ud83e\udd23",
+      "url": "https://stocktwits.com/symbol/TSLA",
+      "score": 2,
+      "num_comments": 0,
+      "created_utc": "2026-12-24T06:27:35Z",
+      "first_seen_utc": 1798105866
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "TSLA",
+      "id": "672364690",
+      "title": "$DJT $SPY $TSLA $SPCX $NVDA \n\nWhen will Trump open a ski resort? No one knows downhill better than Trump.\n\nI want to ski DJT and all Trump scam stocks!",
+      "url": "https://stocktwits.com/symbol/TSLA",
+      "score": 6,
+      "num_comments": 0,
+      "created_utc": "2026-12-24T06:22:29Z",
+      "first_seen_utc": 1798105866
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "TSLA",
+      "id": "672364498",
+      "title": "$LUMN $SPCX $TSLA  \ud83d\ude80 Elon, WTF are you waiting on?!\n\nSpaceX needs more than spectrum to build a terrestrial wireless network. It needs BOOTS ON THE GROUND! \ud83d\udc77\ud83d\udce1\n\nLumen already has them!\n\n\ud83c\udf10 National Level 3 + Qwest/CenturyLink fiber\n\ud83d\udc77 Regional technicians, engineers &amp; network operations\n\ud83c\udfe2 COs, POPs &amp; infrastructure\n\ud83d\udcb0 Existing customers helping fund the workforce\n\u23f1\ufe0f Decades of experience SpaceX can&#39;t buy through a fiber lease!\n\nNow combine that with Starlink, spectrum, orbital lasers &amp; AI compute. \ud83d\udef0\ufe0f\u26a1\n\nFiber where traffic justifies it. Space where terrestrial construction doesn&#39;t!\n\nSpaceX could potentially save YEARS building its wireless network while transforming Lumen into a much bigger infrastructure business.\n\nWhy recreate a national telecom company when one already exists?\n\n**LUMEN ON STEROIDS!** \ud83d\udcaa\ud83d\ude80\ud83d\udd25\n\nThis doesn&#39;t even take into account a future with Billions of $TSLA  \ud83e\udd16 Optimus Robots and \ud83d\ude95 Robitaxis",
+      "url": "https://stocktwits.com/symbol/TSLA",
+      "score": 1,
+      "num_comments": 0,
+      "created_utc": "2026-12-24T06:09:22Z",
+      "first_seen_utc": 1798105866
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "AAPL",
+      "id": "672364314",
+      "title": "$AAPL is about to finish its fourth green year in a row. \n \nIt ended 2022 at 129.93. Wednesday it closed at 342.43, up 26% this year alone. \n \nThe catch: it now trades around 38 times earnings, and Michael Burry is short it because he thinks it&#39;s too expensive. \n \nDoes the streak make it to five in 2027? $QQQ $MSFT",
+      "url": "https://stocktwits.com/symbol/AAPL",
+      "score": 2,
+      "num_comments": 0,
+      "created_utc": "2026-12-24T05:56:26Z",
+      "first_seen_utc": 1798105866
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "TSLA",
+      "id": "672363762",
+      "title": "$SPCX $TSLA $ANT \nLOL which is the best free speech AI model &amp; which is the worst in 2026? \n\n\u201cChatGPT, Claude, Grok and Meta AI all named Grok as the most pro-free speech model of 2026. Three of the four passed over their own models, while Grok named itself. xAI owner Elon Musk has promoted Grok as a \u201cmaximally truth-seeking AI,\u201d and xAI has called Grok the \u201conly non-woke AI in existence.\u201d\n\nThe four models that answered (ChatGPT, Claude, Grok and Meta AI) split on which AI model was the most anti-free speech in 2026. Claude, in a fit of irony, named itself, citing the same Meta Oversight Board study Gemini mentioned. Anthropic\u2019s LLM noted that it is \u201cmore likely to decline political criticisms when it targeted places that restrict free speech.\u201d For its part, Meta AI also named Claude as the most anti-free speech. ChatGPT, meanwhile, named Meta AI for 2026.\u201c",
+      "url": "https://stocktwits.com/symbol/TSLA",
+      "score": 4,
+      "num_comments": 0,
+      "created_utc": "2026-12-24T05:20:00Z",
+      "first_seen_utc": 1798105866
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "AAPL",
+      "id": "672362615",
+      "title": "$AAPL Just curious, what annual return do longs expect here?",
+      "url": "https://stocktwits.com/symbol/AAPL",
+      "score": 1,
+      "num_comments": 0,
+      "created_utc": "2026-12-24T04:18:07Z",
+      "first_seen_utc": 1798105866
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "AAPL",
+      "id": "672359593",
+      "title": "What\u2019s the #luckiest #stock you\u2019ve ever been #long #rightplace #righttime? What #year?  $AAPL $MSFT $WMT $BAC  $KO #investing #holding #longs #trend #trends #trending #news",
+      "url": "https://stocktwits.com/symbol/AAPL",
+      "score": 1,
+      "num_comments": 0,
+      "created_utc": "2026-12-24T02:16:13Z",
+      "first_seen_utc": 1798105866
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "AAPL",
+      "id": "672358231",
+      "title": "$AAPL what exactly is an AI phone? Apple\u2019s Neural Engine was the first NPU in the industry back in 2017, therefore, establishing the foundation of what can presumably be called \u201cAI phone\u201d; so you are already behind in your hypothetical scenario. \n\nI would love to see OpenAI try to beat Apple to the smartphone market , I just can\u2019t see how they would go about doing that \ud83e\udd37\u200d\u2642\ufe0f",
+      "url": "https://stocktwits.com/symbol/AAPL",
+      "score": 1,
+      "num_comments": 0,
+      "created_utc": "2026-12-24T01:31:33Z",
+      "first_seen_utc": 1798105866
+    },
     {
       "source": "stocktwits",
       "symbol": "NVDA",
@@ -206,7 +393,7 @@
       "id": "672354144",
       "title": "What #movies or #shows have you #rewatched the most? $AAPL $NFLX $AMC $DIS $DIA",
       "url": "https://stocktwits.com/symbol/AAPL",
-      "score": 2,
+      "score": 4,
       "num_comments": 0,
       "created_utc": "2026-12-23T23:44:41Z",
       "first_seen_utc": 1798074665
@@ -54814,193 +55001,6 @@
       "num_comments": 0,
       "created_utc": 1792685019,
       "first_seen_utc": 1792725369
-    },
-    {
-      "source": "stocktwits",
-      "symbol": "AAPL",
-      "id": "667131861",
-      "title": "$SPY $AAPL Now that she&#39;s tapped, yet again, the patent pending Lemire Level of 347.25, will she give an eow go for the next one at 350.13 tomorrow?",
-      "url": "https://stocktwits.com/symbol/AAPL",
-      "score": 1,
-      "num_comments": 0,
-      "created_utc": "2026-10-22T16:02:46Z",
-      "first_seen_utc": 1792687035
-    },
-    {
-      "source": "reddit",
-      "subreddit": "tax",
-      "id": "1xcm6td",
-      "title": "Impossible to call IRS about my EIN#??",
-      "url": "https://www.reddit.com/r/tax/comments/1xcm6td/impossible_to_call_irs_about_my_ein/",
-      "score": 0,
-      "num_comments": 0,
-      "created_utc": 1792683973,
-      "first_seen_utc": 1792725369
-    },
-    {
-      "source": "reddit",
-      "subreddit": "dividends",
-      "id": "1xcm6hs",
-      "title": "Suggestions on a Div tracker??",
-      "url": "https://www.reddit.com/r/dividends/comments/1xcm6hs/suggestions_on_a_div_tracker/",
-      "score": 0,
-      "num_comments": 0,
-      "created_utc": 1792683952,
-      "first_seen_utc": 1792703564
-    },
-    {
-      "source": "stocktwits",
-      "symbol": "AAPL",
-      "id": "667129476",
-      "title": "$AAPL $MU Apple was in China hustling memory. Why? Cause their newest AI shit can use it! That\u2019s right, a thermal competent SYSTEM vertically integrated and owns the OS. There\u2019s NO one even close to this ready for an AI total wave push. \n\nAs far as MU goes, clearly Korea can make memory, I prefer it. China will be kicking this out soon. Apple already own solid manufacturing support and relationships in China, it\u2019s a freaking short throw to success. \n\nWe\u2019ll see $500.00 in 2027 and I didn\u2019t like saying this because it\u2019s freaking. Hard for even me to believe.",
-      "url": "https://stocktwits.com/symbol/AAPL",
-      "score": 1,
-      "num_comments": 0,
-      "created_utc": "2026-10-22T15:45:51Z",
-      "first_seen_utc": 1792687035
-    },
-    {
-      "source": "stocktwits",
-      "symbol": "AAPL",
-      "id": "667129222",
-      "title": "Annualized growth from 2020\u20132025: \n \n$MA \nRevenue: 16.5% \nNet income: 18.5% \nEPS: 21.0% \n \n$AAPL \nRevenue: 8.7% \nNet income: 14.3% \nEPS: 17.9% \n \n$V \nRevenue: 12.9% \nNet income: 13.6% \nEPS: 15.8% \n \n$MSFT \nRevenue: 14.5% \nNet income: 18.1% \nEPS: 18.8% \n \n$WM \nRevenue: 10.6% \nNet income: 12.6% \nEPS: 13.7% \n \nWhat do you notice? \n \nEPS growing faster than net income, and net income growing faster than revenue. \n \n1. When profits grow faster than revenue, the business is keeping more of each sales dollar (margin expansion) \n \n2. When shares are being bought back, it will boost EPS growth",
-      "url": "https://stocktwits.com/symbol/AAPL",
-      "score": 2,
-      "num_comments": 0,
-      "created_utc": "2026-10-22T15:44:08Z",
-      "first_seen_utc": 1792687035
-    },
-    {
-      "source": "reddit",
-      "subreddit": "stocks",
-      "id": "1xcln7d",
-      "title": "My wife is receiving stocks through her Grandmothers will. How does this work?",
-      "url": "https://www.reddit.com/r/stocks/comments/1xcln7d/my_wife_is_receiving_stocks_through_her/",
-      "score": 0,
-      "num_comments": 0,
-      "created_utc": 1792682757,
-      "first_seen_utc": 1792687035
-    },
-    {
-      "source": "reddit",
-      "subreddit": "stocks",
-      "id": "1xcl3zi",
-      "title": "What's been happening with the S&P 500 these past few days?",
-      "url": "https://www.reddit.com/r/stocks/comments/1xcl3zi/whats_been_happening_with_the_sp_500_these_past/",
-      "score": 0,
-      "num_comments": 0,
-      "created_utc": 1792681599,
-      "first_seen_utc": 1792687035
-    },
-    {
-      "source": "reddit",
-      "subreddit": "personalfinance",
-      "id": "1xcl0zs",
-      "title": "What HYSA for someone looking to buy a house in the next 2-3 years?",
-      "url": "https://www.reddit.com/r/personalfinance/comments/1xcl0zs/what_hysa_for_someone_looking_to_buy_a_house_in/",
-      "score": 0,
-      "num_comments": 0,
-      "created_utc": 1792681402,
-      "first_seen_utc": 1792687035
-    },
-    {
-      "source": "reddit",
-      "subreddit": "investing",
-      "id": "1xckvib",
-      "title": "Securing your account against hacking?",
-      "url": "https://www.reddit.com/r/investing/comments/1xckvib/securing_your_account_against_hacking/",
-      "score": 0,
-      "num_comments": 0,
-      "created_utc": 1792681070,
-      "first_seen_utc": 1792725369
-    },
-    {
-      "source": "reddit",
-      "subreddit": "investing",
-      "id": "1xckecx",
-      "title": "Using ChatGPT/Claude for stock research: how do you keep track when news changes your thesis?",
-      "url": "https://www.reddit.com/r/investing/comments/1xckecx/using_chatgptclaude_for_stock_research_how_do_you/",
-      "score": 0,
-      "num_comments": 0,
-      "created_utc": 1792679975,
-      "first_seen_utc": 1792725369
-    },
-    {
-      "source": "reddit",
-      "subreddit": "stocks",
-      "id": "1xckck0",
-      "title": "Using ChatGPT/Claude for stock research: how do you keep track when news changes your thesis?",
-      "url": "https://www.reddit.com/r/stocks/comments/1xckck0/using_chatgptclaude_for_stock_research_how_do_you/",
-      "score": 0,
-      "num_comments": 0,
-      "created_utc": 1792679855,
-      "first_seen_utc": 1792687035
-    },
-    {
-      "source": "reddit",
-      "subreddit": "dividends",
-      "id": "1xciiyf",
-      "title": "$ZTS: Underrated Dividend Compounder?",
-      "url": "https://www.reddit.com/r/dividends/comments/1xciiyf/zts_underrated_dividend_compounder/",
-      "score": 0,
-      "num_comments": 0,
-      "created_utc": 1792675573,
-      "first_seen_utc": 1792703564
-    },
-    {
-      "source": "reddit",
-      "subreddit": "personalfinance",
-      "id": "1xcfwcf",
-      "title": "Should i buy a used toyota corolla or just go for a new one?",
-      "url": "https://www.reddit.com/r/personalfinance/comments/1xcfwcf/should_i_buy_a_used_toyota_corolla_or_just_go_for/",
-      "score": 0,
-      "num_comments": 0,
-      "created_utc": 1792668236,
-      "first_seen_utc": 1792687035
-    },
-    {
-      "source": "stocktwits",
-      "symbol": "SPY",
-      "id": "667093218",
-      "title": "$SPY are we gettint a fake peace deal today ?",
-      "url": "https://stocktwits.com/symbol/SPY",
-      "score": 4,
-      "num_comments": 0,
-      "created_utc": "2026-10-22T11:02:35Z",
-      "first_seen_utc": 1792667346
-    },
-    {
-      "source": "stocktwits",
-      "symbol": "SPY",
-      "id": "667093134",
-      "title": "Lot of jawboning and convenient \u201cleaks\u201d of military action to major outlets like NYT, WSJ, Axios, etc. right before de-escalation? If only we had seen this a million times this year alone.\n\nMarket reacts sure but each time less and less as its been made to look foolish.\n\n$SPY $TLT",
-      "url": "https://stocktwits.com/symbol/SPY",
-      "score": 2,
-      "num_comments": 0,
-      "created_utc": "2026-10-22T11:01:00Z",
-      "first_seen_utc": 1792667346
-    },
-    {
-      "source": "stocktwits",
-      "symbol": "SPY",
-      "id": "667093043",
-      "title": "$SPY what the fuck is happening again?",
-      "url": "https://stocktwits.com/symbol/SPY",
-      "score": 3,
-      "num_comments": 0,
-      "created_utc": "2026-10-22T10:58:52Z",
-      "first_seen_utc": 1792667346
-    },
-    {
-      "source": "stocktwits",
-      "symbol": "SPY",
-      "id": "667093033",
-      "title": "$QQQ $SPY \n\nSo the market falls on AI spending worries again yet the stocks that are going to reap the benefits of that spending tank more ? Fucking retarded",
-      "url": "https://stocktwits.com/symbol/SPY",
-      "score": 3,
-      "num_comments": 0,
-      "created_utc": "2026-10-22T10:58:33Z",
-      "first_seen_utc": 1792667346
     }
   ]
 }
