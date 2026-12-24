@@ -1,7 +1,128 @@
 {
-  "generated_at": "2026-12-24T09:51:06.170985+00:00",
+  "generated_at": "2026-12-24T18:18:40.684450+00:00",
   "count": 5000,
   "questions": [
+    {
+      "source": "stocktwits",
+      "symbol": "SPY",
+      "id": "672403676",
+      "title": "$QQQ market makers flipping sides?! $SPY",
+      "url": "https://stocktwits.com/symbol/SPY",
+      "score": 1,
+      "num_comments": 0,
+      "created_utc": "2026-12-24T18:10:40Z",
+      "first_seen_utc": 1798136320
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "SPY",
+      "id": "672403571",
+      "title": "$SPY $DIA $QQQ what time does Trump speak?",
+      "url": "https://stocktwits.com/symbol/SPY",
+      "score": 0,
+      "num_comments": 0,
+      "created_utc": "2026-12-24T18:09:28Z",
+      "first_seen_utc": 1798136320
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "SPY",
+      "id": "672403387",
+      "title": "$MU $QQQ $SPY what did Bernie and Warren say to bring down the memory names  ? $MU",
+      "url": "https://stocktwits.com/symbol/SPY",
+      "score": 0,
+      "num_comments": 0,
+      "created_utc": "2026-12-24T18:07:24Z",
+      "first_seen_utc": 1798136320
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "NVDA",
+      "id": "672403306",
+      "title": "$NVDA whats price target for this? i know its 170 or 177 or 180 or 188",
+      "url": "https://stocktwits.com/symbol/NVDA",
+      "score": 0,
+      "num_comments": 0,
+      "created_utc": "2026-12-24T18:06:28Z",
+      "first_seen_utc": 1798136320
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "BTC.X",
+      "id": "672403239",
+      "title": "$BTC.X $MSTR $ETH.X $XRP.X \nhttps://youtube.com/watch?v=7Rv3wfwIVBc&amp;si=R_jjZYXvvLHrdVu-",
+      "url": "https://stocktwits.com/symbol/BTC.X",
+      "score": 0,
+      "num_comments": 0,
+      "created_utc": "2026-12-24T18:05:52Z",
+      "first_seen_utc": 1798136320
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "AAPL",
+      "id": "672403189",
+      "title": "$SPY Merry X-mas you filthy animals! \ud83d\ude06 \nI hope you all get your GI Joe&#39;s with the Kung Fu Grip!!! \n \nhttps://www.youtube.com/watch?v=ySxHud7abko \n \n$BB $BABA $GOOGL $AAPL",
+      "url": "https://stocktwits.com/symbol/AAPL",
+      "score": 4,
+      "num_comments": 0,
+      "created_utc": "2026-12-24T18:05:22Z",
+      "first_seen_utc": 1798136320
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "TSLA",
+      "id": "672402560",
+      "title": "$TSLA holy flush into close gap down open Monday below 390 for the kiss of death? \ud83e\udd14",
+      "url": "https://stocktwits.com/symbol/TSLA",
+      "score": 1,
+      "num_comments": 0,
+      "created_utc": "2026-12-24T17:59:55Z",
+      "first_seen_utc": 1798136320
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "AAPL",
+      "id": "672399842",
+      "title": "The 5 biggest bullish options flows today (Dec 24, through 11:07 AM ET), by call premium: \n \n1. $NVDA: $169.2M in calls, about three quarters of the premium, 567,487 call contracts (bullish) \n2. $TSLA: $88.1M in calls, about two thirds of the premium, 126,980 call contracts (bullish) \n3. $META: $70.4M in calls, about two thirds of the premium, 40,171 call contracts (bullish) \n4. $AAPL: $63.0M in calls, about three quarters of the premium, 76,831 call contracts (bullish) \n5. $AMZN: $35.8M in calls, about two thirds of the premium, 73,597 call contracts (bullish) \n \nCalls led the money in all five. \n \nSource: GTA Terminal from Global Traders Academy. \n \nRead the article for full details: \nhttps://globaltradersacademy.com/options-flow?utm_source=stocktwits&amp;utm_medium=social",
+      "url": "https://stocktwits.com/symbol/AAPL",
+      "score": 1,
+      "num_comments": 0,
+      "created_utc": "2026-12-24T17:34:58Z",
+      "first_seen_utc": 1798136320
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "AAPL",
+      "id": "672397884",
+      "title": "$AAPL can you close above $345, trying to see something?",
+      "url": "https://stocktwits.com/symbol/AAPL",
+      "score": 1,
+      "num_comments": 0,
+      "created_utc": "2026-12-24T17:15:14Z",
+      "first_seen_utc": 1798136320
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "AAPL",
+      "id": "672392044",
+      "title": "$AAPL What&#39;s even better than an iphone duo for Christmas? Apple shares for Christmas! \ud83c\udf81\ud83c\udf84",
+      "url": "https://stocktwits.com/symbol/AAPL",
+      "score": 2,
+      "num_comments": 0,
+      "created_utc": "2026-12-24T16:22:17Z",
+      "first_seen_utc": 1798136320
+    },
+    {
+      "source": "stocktwits",
+      "symbol": "AAPL",
+      "id": "672382867",
+      "title": "$AAPL options: 33,501 contracts traded so far today (Dec 24), as of 9:53 AM ET. The Dec 24 expiry alone: 22,428 contracts, put/call ratio by volume 0.27. \n \nSource: GTA Terminal from Global Traders Academy. \n \nRead the article for full details: \nhttps://globaltradersacademy.com/articles/apple-aapl-options-volume-33-501-contracts-traded-so-far-today-dec-24?utm_source=stocktwits&amp;utm_medium=social",
+      "url": "https://stocktwits.com/symbol/AAPL",
+      "score": 1,
+      "num_comments": 0,
+      "created_utc": "2026-12-24T15:11:33Z",
+      "first_seen_utc": 1798136320
+    },
     {
       "source": "stocktwits",
       "symbol": "NVDA",
@@ -54880,127 +55001,6 @@
       "num_comments": 0,
       "created_utc": "2026-10-22T16:30:03Z",
       "first_seen_utc": 1792687035
-    },
-    {
-      "source": "stocktwits",
-      "symbol": "BTC.X",
-      "id": "667135306",
-      "title": "$BTC.X you \ud83d\udc3b upset right now ? See what happens when you don\u2019t understand leverage you live in the abyss",
-      "url": "https://stocktwits.com/symbol/BTC.X",
-      "score": 0,
-      "num_comments": 0,
-      "created_utc": "2026-10-22T16:28:49Z",
-      "first_seen_utc": 1792687035
-    },
-    {
-      "source": "stocktwits",
-      "symbol": "TSLA",
-      "id": "667135179",
-      "title": "$TSLA Did everybody get there monthly puts?",
-      "url": "https://stocktwits.com/symbol/TSLA",
-      "score": 3,
-      "num_comments": 0,
-      "created_utc": "2026-10-22T16:27:44Z",
-      "first_seen_utc": 1792687035
-    },
-    {
-      "source": "reddit",
-      "subreddit": "personalfinance",
-      "id": "1xcnakk",
-      "title": "23, new job, paid off $2k CC debt, put all spending on credit cards?",
-      "url": "https://www.reddit.com/r/personalfinance/comments/1xcnakk/23_new_job_paid_off_2k_cc_debt_put_all_spending/",
-      "score": 0,
-      "num_comments": 0,
-      "created_utc": 1792686404,
-      "first_seen_utc": 1792687035
-    },
-    {
-      "source": "stocktwits",
-      "symbol": "BTC.X",
-      "id": "667134667",
-      "title": "$BTC.X who is kidding who? \ud83d\udc1d\ud83d\udc1d\ud83d\udc1d\ud83c\udf7f\ud83c\udf7f\ud83c\udf7f\ud83d\ude08\ud83d\ude08\ud83d\ude08\ud83d\udca5\ud83d\udca5\ud83d\udca5",
-      "url": "https://stocktwits.com/symbol/BTC.X",
-      "score": 1,
-      "num_comments": 0,
-      "created_utc": "2026-10-22T16:23:50Z",
-      "first_seen_utc": 1792687035
-    },
-    {
-      "source": "reddit",
-      "subreddit": "personalfinance",
-      "id": "1xcn4ah",
-      "title": "Lump sum payment from trust, how much to park in HYSA how much for ETFs?",
-      "url": "https://www.reddit.com/r/personalfinance/comments/1xcn4ah/lump_sum_payment_from_trust_how_much_to_park_in/",
-      "score": 0,
-      "num_comments": 0,
-      "created_utc": 1792686034,
-      "first_seen_utc": 1792687035
-    },
-    {
-      "source": "reddit",
-      "subreddit": "dividends",
-      "id": "1xcn4a9",
-      "title": "When Does Reinvesting Dividends Stop Making Sense?",
-      "url": "https://www.reddit.com/r/dividends/comments/1xcn4a9/when_does_reinvesting_dividends_stop_making_sense/",
-      "score": 0,
-      "num_comments": 0,
-      "created_utc": 1792686034,
-      "first_seen_utc": 1792703564
-    },
-    {
-      "source": "stocktwits",
-      "symbol": "BTC.X",
-      "id": "667133701",
-      "title": "$BTC.X is that why crypto is also dropping?",
-      "url": "https://stocktwits.com/symbol/BTC.X",
-      "score": 1,
-      "num_comments": 0,
-      "created_utc": "2026-10-22T16:16:31Z",
-      "first_seen_utc": 1792687035
-    },
-    {
-      "source": "stocktwits",
-      "symbol": "NVDA",
-      "id": "667133640",
-      "title": "$PLTR $MU $SPY $NVDA $AMD  \n \n https://seekingalpha.com/news/4656032-palantir-continues-to-drive-up-us-government-commercial-deals-into-q3-earnings-citi?utm_content=link-1&amp;position=rta_news_sublogic2_main_0_title&amp;utm_source=seeking_alpha&amp;utm_campaign=rta-stock-news&amp;messageid=2900&amp;mailingid=48056879&amp;serial=48056879.23352&amp;utm_term=48056879.23352&amp;source=email_2900&amp;utm_medium=email",
-      "url": "https://stocktwits.com/symbol/NVDA",
-      "score": 5,
-      "num_comments": 0,
-      "created_utc": "2026-10-22T16:15:59Z",
-      "first_seen_utc": 1792687035
-    },
-    {
-      "source": "stocktwits",
-      "symbol": "BTC.X",
-      "id": "667133286",
-      "title": "$BTC.X you think Jamie Dimon Larry Fink going to help you ? \ud83e\udd23",
-      "url": "https://stocktwits.com/symbol/BTC.X",
-      "score": 0,
-      "num_comments": 0,
-      "created_utc": "2026-10-22T16:13:14Z",
-      "first_seen_utc": 1792687035
-    },
-    {
-      "source": "reddit",
-      "subreddit": "personalfinance",
-      "id": "1xcmocu",
-      "title": "What would be the best move?",
-      "url": "https://www.reddit.com/r/personalfinance/comments/1xcmocu/what_would_be_the_best_move/",
-      "score": 0,
-      "num_comments": 0,
-      "created_utc": 1792685058,
-      "first_seen_utc": 1792687035
-    },
-    {
-      "source": "reddit",
-      "subreddit": "investing",
-      "id": "1xcmnqd",
-      "title": "Are uranium stocks a good long term hold for 5-10 years?",
-      "url": "https://www.reddit.com/r/investing/comments/1xcmnqd/are_uranium_stocks_a_good_long_term_hold_for_510/",
-      "score": 0,
-      "num_comments": 0,
-      "created_utc": 1792685019,
-      "first_seen_utc": 1792725369
     }
   ]
 }
